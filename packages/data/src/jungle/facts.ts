@@ -49,8 +49,7 @@ const campFacts: JungleFact[] = CAMPS.flatMap(([id, name]) => [
   id === 'scuttle'
     ? fromOwner('camp.scuttle.firstSpawn', 'Rift Scuttler: first spawn', 95, 'seconds', 'Scuttle spawns at 1:35.',
       'Riot\'s 7.3 notes say "The first spawn has been moved to 1: 30."')
-    : measure(`camp.${id}.firstSpawn`, `${name}: first spawn`, 'seconds',
-      'No source gives the other camps\' first spawn (the Scuttler\'s is 1:35).'),
+    : estimate(`camp.${id}.firstSpawn`, `${name}: first spawn`, 20, 'seconds', 'the camps start spawning at 00:20.'),
   id === 'scuttle'
     ? estimate('camp.scuttle.respawn', 'Rift Scuttler: respawn after it dies', 120, 'seconds', 'Scuttle takes 2 minutes to respawn.', RESPAWN_NOTE)
     : id === 'blue' || id === 'red'
@@ -92,9 +91,11 @@ const mapFacts: JungleFact[] = [
     'either 30% or 33% of the kill gold if only one person assists.', 'Owner unsure: 30% or 33%.'),
   estimate('map.assist.sharedShare', 'Assists with 2+ assisters: share of the kill gold, split between them', 0.5, 'ratio',
     '50% of the kill gold split among everyone who got an assist.'),
+  estimate('map.recall.channel', 'Recall: channel time', 6, 'seconds', 'the recall takes 6 seconds.'),
+  estimate('map.recall.walkToJungle', 'Recall: walk from base to your first camp', 15, 'seconds', 'the walking is like 15 seconds.'),
   estimate('map.passiveGoldPerSecond', 'Passive gold per second', 3, 'gold', 'passive gold is like 3 per second.',
     'Note when it starts.'),
-  measure('map.firstBlood.bonus', 'First blood: bonus gold on top of the kill', 'gold'),
+  estimate('map.firstBlood.gold', 'First blood: total gold for the kill', 450, 'gold', 'first blood is 450 gold.'),
   measure('minion.wave.goldAt2min', 'One full wave at 2:00 (3 melee + 3 caster): gold', 'gold'),
   measure('minion.wave.goldAt8min', 'One cannon wave at 8:00: gold', 'gold'),
   measure('minion.wave.goldAt14min', 'One cannon wave at 14:00: gold', 'gold'),
@@ -109,6 +110,8 @@ const mapFacts: JungleFact[] = [
   known('turret.outer.plateDecayStep', '7.3', 'Outer plate gold lost every 30 seconds', 10, 'gold',
     n73('Turret plate Gold: -10 every 30 seconds, down to a minimum of 100 Gold'),
     '4 steps of 10 from 140 reaches the 100 floor at 6:30.'),
+  known('turret.outer.plateDecayInterval', '7.3', 'Outer plate gold: seconds between drops', 30, 'seconds',
+    n73('Turret plate Gold: -10 every 30 seconds, down to a minimum of 100 Gold')),
   known('turret.outer.plateGoldMin', '7.3', 'Outer plate gold floor', 100, 'gold',
     n73('Turret plate Gold: -10 every 30 seconds, down to a minimum of 100 Gold')),
   known('turret.destroyGold', '7.3', 'Gold for destroying a turret (other than plates and bounties)', 0, 'gold',

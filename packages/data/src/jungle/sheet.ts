@@ -42,6 +42,7 @@ export function renderJungleSheet(patch: string): string {
     '- [ ] Do the other camps spawn with the Scuttler (1:35), or at their own times?',
     '- [ ] Does Smite\'s +20 gold per camp start only after the second upgrade (1400 damage)?',
     '- [ ] Stack gold: is it 30 now (the notes skip a 45 → 40 change)?',
+    '- [ ] Outer plate gold: is it already 130 at 5:00, or does the first drop come at 5:30?',
     '',
   ]
   const shownNotes = new Set<string>()

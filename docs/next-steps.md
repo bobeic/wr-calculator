@@ -146,10 +146,34 @@ Steps once a name is chosen:
       not yet in the data.
     - **Needs the owner:** a custom-game session with the sheet (camp gold/XP/spawns, epic monster gold and timers,
       kill/assist/first-blood and wave gold, and ticking the sourced values).
-    - **Phase 1, gold model in the engine:** pure, tested; takes the jungle values as inputs so it works before the
-      measurements land. Full clear GPM, stack income and waste, gank break-even (with follow-up discount and an
-      optional cost of failing), Scuttle and invade value, Herald plate value, Dragon buffs priced with the
-      gold-efficiency maths where they're stats (others marked "not priced"), wave vs camp after 12:00. Shows working.
+    - **Owner's estimates (2026-12-14, source kind `estimate`, still on the sheet):** camps 100 gold (Scuttle 85);
+      respawns Blue/Red 2:25, small camps 1:50, Scuttle 2:00 (a respawn starts when the camp dies); kill 300;
+      assist 33% alone or 50% split; passive gold 3/s. Owner: numbers adjustable, mechanics fixed.
+    - **Phase 1, gold model in the engine: done.** `packages/calc/src/jungle/gold-model.ts`, defaults from
+      `jungleNumbers(patch)` in `@wr-calc/data` (which also lists the unverified keys used). The wage is farming on
+      cooldown (Σ camp gold ÷ respawn); a play's cost is how late it makes each camp (a respawn starts on the kill),
+      so a gank while camps respawn is free. `scorePlay` gives the break-even chance by own gold (follow-up discount
+      0.5, optional fail cost), the team swing as information and a flag for plays that lose the team gold; also
+      kill/assist gold, plate decay, Herald gold, the lane gold cut. Every answer carries its working.
+      Owner's correction: a delayed camp isn't lost, you take it later, so `campDelayCost` is only an upper bound.
+      The real figure is `simulateJungle` / `compareWithFarming` (`packages/calc/src/jungle/timeline.ts`): the route
+      second by second (clear + walk per camp, waits for respawns, plays slotted in after N clears), gold by minute
+      against pure farming. Owner's route: Gromp, Blue, Wolves, Raptors, Red, Krugs, Scuttle; six camps done by
+      ~1:35-1:45, Scuttle by ~2:00, then gank or reset to Gromp. Camps first spawn at 0:20 (owner). Invades are
+      in too (`enemyClears`: the enemy takes a camp that's up, gets its gold, and you skip it). The owner wants the
+      examples kept to the first 6 minutes, the most consistent part of the game before objectives.
+      Over 6 minutes: a fast clearer waits ~2 minutes for respawns, so a 30s first-blood gank after 3 camps ends the
+      full 450 ahead (a 45s gank after the full clear is free; +350 if the enemy takes the respawned Gromp at 2:30 meanwhile); a slow clearer (25s per camp) never waits and
+      ends +350.
+      Pathing: after the first clear the jungler takes whichever camp is up soonest (ties in route order), which
+      gives the owner's second clear: Gromp, Wolves, Raptors, Blue, then Krugs and Red. Owner: at that Blue the
+      enemy has usually taken theirs too, and it's the big decision: path back bot side (Krugs, Red), gank top, or
+      invade (a lesson, and a planner choice). 3 camps into mid usually follows a red-side start (Krugs, Red,
+      Raptors).
+      Recalls: a play with `routine: true` stays in the pure-farm line (owner: people usually recall after the first
+      full clear); recall 6s channel + ~15s walk to the first camp (owner's estimate, `map.recall.*`). `atEnd` says where you
+      are at the end (clearing, waiting, away) and when each camp is up, e.g. for the 6:00 objectives.
+      Not yet: stacks (owner: later), XP (no values), Dragon buffs in gold, invade risk as a chance.
     - **Phase 2, site tools:** break-even gank calculator and jungle gold planner, state in the URL, unverified
       numbers labelled.
     - **Phase 3, lessons hub:** `content/lessons/jungle/<slug>.md` at `/learn/jungle/<slug>/` plus an index; each

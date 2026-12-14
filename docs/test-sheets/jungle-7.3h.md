@@ -13,6 +13,7 @@ Also answer:
 - [ ] Do the other camps spawn with the Scuttler (1:35), or at their own times?
 - [ ] Does Smite's +20 gold per camp start only after the second upgrade (1400 damage)?
 - [ ] Stack gold: is it 30 now (the notes skip a 45 → 40 change)?
+- [ ] Outer plate gold: is it already 130 at 5:00, or does the first drop come at 5:30?
 
 ## Camps
 
@@ -20,27 +21,27 @@ Also answer:
 |---|---|---|---|---|
 | [ ] | Blue Sentinel: gold (whole camp, without the stack bonus)<br>_7.3 notes: "[Removed] Monster gold scaling", so one number should hold all game._ | 100 gold | your estimate | |
 | [ ] | Blue Sentinel: XP (whole camp) | **measure** | - | |
-| [ ] | Blue Sentinel: first spawn<br>_No source gives the other camps' first spawn (the Scuttler's is 1:35)._ | **measure** | - | |
+| [ ] | Blue Sentinel: first spawn | 0:20 | your estimate | |
 | [ ] | Blue Sentinel: respawn after the camp is cleared<br>_No reliable source. wildriftmeta's 2026 pathing guide says 2:30 for every camp; 2020-21 guides say 1:30 for small camps, 2:30 for buffs and 2:00 for the Scuttler._ | 2:25 | your estimate | |
 | [ ] | Red Brambleback: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Red Brambleback: XP (whole camp) | **measure** | - | |
-| [ ] | Red Brambleback: first spawn | **measure** | - | |
+| [ ] | Red Brambleback: first spawn | 0:20 | your estimate | |
 | [ ] | Red Brambleback: respawn after the camp is cleared | 2:25 | your estimate | |
 | [ ] | Gromp: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Gromp: XP (whole camp) | **measure** | - | |
-| [ ] | Gromp: first spawn | **measure** | - | |
+| [ ] | Gromp: first spawn | 0:20 | your estimate | |
 | [ ] | Gromp: respawn after the camp is cleared | 1:50 | your estimate | |
 | [ ] | Krugs: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Krugs: XP (whole camp) | **measure** | - | |
-| [ ] | Krugs: first spawn | **measure** | - | |
+| [ ] | Krugs: first spawn | 0:20 | your estimate | |
 | [ ] | Krugs: respawn after the camp is cleared | 1:50 | your estimate | |
 | [ ] | Raptors: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Raptors: XP (whole camp) | **measure** | - | |
-| [ ] | Raptors: first spawn | **measure** | - | |
+| [ ] | Raptors: first spawn | 0:20 | your estimate | |
 | [ ] | Raptors: respawn after the camp is cleared | 1:50 | your estimate | |
 | [ ] | Murk Wolves: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Murk Wolves: XP (whole camp) | **measure** | - | |
-| [ ] | Murk Wolves: first spawn | **measure** | - | |
+| [ ] | Murk Wolves: first spawn | 0:20 | your estimate | |
 | [ ] | Murk Wolves: respawn after the camp is cleared | 1:50 | your estimate | |
 | [ ] | Rift Scuttler: gold (without the stack bonus) | 85 gold | your estimate | |
 | [ ] | Rift Scuttler: XP (whole camp) | **measure** | - | |
@@ -78,8 +79,10 @@ Also answer:
 | [ ] | Champion kill: gold (no bounty on either side) | 300 gold | your estimate | |
 | [ ] | Assist with one assister: share of the kill gold<br>_Owner unsure: 30% or 33%._ | 33% | your estimate | |
 | [ ] | Assists with 2+ assisters: share of the kill gold, split between them | 50% | your estimate | |
+| [ ] | Recall: channel time | 0:06 | your estimate | |
+| [ ] | Recall: walk from base to your first camp | 0:15 | your estimate | |
 | [ ] | Passive gold per second<br>_Note when it starts._ | 3 gold | your estimate | |
-| [ ] | First blood: bonus gold on top of the kill | **measure** | - | |
+| [ ] | First blood: total gold for the kill | 450 gold | your estimate | |
 | [ ] | One full wave at 2:00 (3 melee + 3 caster): gold | **measure** | - | |
 | [ ] | One cannon wave at 8:00: gold | **measure** | - | |
 | [ ] | One cannon wave at 14:00: gold | **measure** | - | |
@@ -88,6 +91,7 @@ Also answer:
 | [ ] | Inner and inhibitor turrets: gold per plate | 120 gold | notes 7.3 | |
 | [ ] | Outer plate gold starts to decay at | 5:00 | notes 7.3 | |
 | [ ] | Outer plate gold lost every 30 seconds<br>_4 steps of 10 from 140 reaches the 100 floor at 6:30._ | 10 gold | notes 7.3 | |
+| [ ] | Outer plate gold: seconds between drops | 0:30 | notes 7.3 | |
 | [ ] | Outer plate gold floor | 100 gold | notes 7.3 | |
 | [ ] | Gold for destroying a turret (other than plates and bounties) | 0 gold | notes 7.3 | |
 | [ ] | First turret of the game: bonus gold | 150 gold | notes 7.3 | |
