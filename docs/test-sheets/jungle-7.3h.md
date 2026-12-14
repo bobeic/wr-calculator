@@ -13,6 +13,7 @@ Also answer:
 - [ ] Do the other camps spawn with the Scuttler (1:35), or at their own times?
 - [ ] Does Smite's +20 gold per camp start only after the second upgrade (1400 damage)?
 - [ ] Stack gold: is it 30 now (the notes skip a 45 → 40 change)?
+- [ ] Outer plate gold: is it already 130 at 5:00, or does the first drop come at 5:30?
 
 ## Camps
 
@@ -88,6 +89,7 @@ Also answer:
 | [ ] | Inner and inhibitor turrets: gold per plate | 120 gold | notes 7.3 | |
 | [ ] | Outer plate gold starts to decay at | 5:00 | notes 7.3 | |
 | [ ] | Outer plate gold lost every 30 seconds<br>_4 steps of 10 from 140 reaches the 100 floor at 6:30._ | 10 gold | notes 7.3 | |
+| [ ] | Outer plate gold: seconds between drops | 0:30 | notes 7.3 | |
 | [ ] | Outer plate gold floor | 100 gold | notes 7.3 | |
 | [ ] | Gold for destroying a turret (other than plates and bounties) | 0 gold | notes 7.3 | |
 | [ ] | First turret of the game: bonus gold | 150 gold | notes 7.3 | |

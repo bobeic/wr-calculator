@@ -109,6 +109,8 @@ const mapFacts: JungleFact[] = [
   known('turret.outer.plateDecayStep', '7.3', 'Outer plate gold lost every 30 seconds', 10, 'gold',
     n73('Turret plate Gold: -10 every 30 seconds, down to a minimum of 100 Gold'),
     '4 steps of 10 from 140 reaches the 100 floor at 6:30.'),
+  known('turret.outer.plateDecayInterval', '7.3', 'Outer plate gold: seconds between drops', 30, 'seconds',
+    n73('Turret plate Gold: -10 every 30 seconds, down to a minimum of 100 Gold')),
   known('turret.outer.plateGoldMin', '7.3', 'Outer plate gold floor', 100, 'gold',
     n73('Turret plate Gold: -10 every 30 seconds, down to a minimum of 100 Gold')),
   known('turret.destroyGold', '7.3', 'Gold for destroying a turret (other than plates and bounties)', 0, 'gold',

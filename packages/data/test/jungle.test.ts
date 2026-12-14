@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { JungleFactSchema } from '@wr-calc/schema'
-import { JUNGLE_FACTS, comparePatches, jungleFacts, jungleValue, renderJungleSheet } from '../src/jungle'
+import { JUNGLE_FACTS, comparePatches, jungleFacts, jungleNumbers, jungleValue, renderJungleSheet } from '../src/jungle'
 
 describe('jungle facts', () => {
   it('all parse, and no key appears twice on one patch', () => {
@@ -50,5 +50,16 @@ describe('jungle measurement sheet', () => {
     expect(sheet).not.toContain('Rift Scuttler: first spawn')
     expect(sheet).toMatch(/Gold for spending a stack on a camp \(Conservation\).*\| 30 gold \| notes 7\.3f \|/)
     expect(sheet).toMatch(/\| 90% \| notes 7\.3 \|/)
+  })
+})
+
+describe('jungleNumbers', () => {
+  it('builds the gold model\'s defaults and lists what is unverified', () => {
+    const { numbers, unverified } = jungleNumbers('7.3h')
+    expect(numbers.camps.scuttle).toEqual({ gold: 85, respawn: 120 })
+    expect(numbers.camps.blue.respawn).toBe(145)
+    expect(numbers.plateDecayInterval).toBe(30)
+    expect(unverified).toContain('camp.blue.gold')
+    expect(unverified).toContain('turret.outer.plateGold')
   })
 })
