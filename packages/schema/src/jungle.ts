@@ -2,7 +2,8 @@ import { z } from 'zod'
 
 /** Where a jungle number comes from. `date` is the source's publish date (or, for a measurement, the session date). */
 export const JungleSourceSchema = z.object({
-  kind: z.enum(['patch-notes', 'guide-site', 'measured']),
+  /** `estimate`: the owner's recollection, good enough to work with until it's measured. */
+  kind: z.enum(['patch-notes', 'guide-site', 'estimate', 'measured']),
   url: z.string().url().optional(),
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   /** The source's own words, or what was measured and how. */
