@@ -163,7 +163,7 @@ Steps once a name is chosen:
       in too (`enemyClears`: the enemy takes a camp that's up, gets its gold, and you skip it). The owner wants the
       examples kept to the first 6 minutes, the most consistent part of the game before objectives.
       Over 6 minutes: a fast clearer waits ~2 minutes for respawns, so a 30s first-blood gank after 3 camps ends the
-      full 450 ahead (+350 if the enemy takes Raptors meanwhile); a slow clearer (25s per camp) never waits and
+      full 450 ahead (a 45s gank after the full clear is free; +350 if the enemy takes the respawned Gromp at 2:30 meanwhile); a slow clearer (25s per camp) never waits and
       ends +350.
       Not yet: stacks (owner: later), XP (no values), Dragon buffs in gold, invade risk as a chance.
     - **Phase 2, site tools:** break-even gank calculator and jungle gold planner, state in the URL, unverified

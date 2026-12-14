@@ -25,6 +25,9 @@ const PLAN: JunglePlan = {
   firstSpawn: { ...each(20, 95) },
 }
 const FIRST_BLOOD = { label: 'gank mid, first blood', afterClears: 3, seconds: 30, gold: 450 }
+// Full clear and Scuttle, then a 45s gank; the enemy jungler takes your Gromp at 2:30, just after it respawns.
+const AFTER_FULL_CLEAR = { label: 'gank mid, first blood', afterClears: 7, seconds: 45, gold: 450 }
+const GROMP_INVADED = [{ camp: 'gromp' as const, at: 150 }]
 
 describe('simulateJungle', () => {
   it('clears the first route on time and waits for camps that are respawning', () => {
@@ -39,9 +42,9 @@ describe('simulateJungle', () => {
   })
 
   it('an invade takes a camp that is up, and you skip it', () => {
-    const run = simulateJungle(N, { ...PLAN, plays: [FIRST_BLOOD], enemyClears: [{ camp: 'raptors', at: 70 }] })
+    const run = simulateJungle(N, { ...PLAN, plays: [AFTER_FULL_CLEAR], enemyClears: GROMP_INVADED })
     expect(run.enemyGold).toBe(100)
-    expect(run.events.map((e) => e.label).slice(3, 6)).toEqual(['enemy took raptors', 'gank mid, first blood', 'red'])
+    expect(run.events.map((e) => e.label).slice(7, 10)).toEqual(['enemy took gromp', 'gank mid, first blood', 'blue'])
     expect(run.events.map((e) => e.total)).toEqual([...run.events.map((e) => e.total)].sort((a, b) => a - b))
   })
 
@@ -59,8 +62,12 @@ describe('compareWithFarming (first 6 minutes)', () => {
     expect(simulateJungle(N, { ...PLAN, plays: [FIRST_BLOOD] }).waited).toBe(simulateJungle(N, PLAN).waited - 30)
   })
 
-  it('the same gank while the enemy takes your Raptors: 100 less', () => {
-    expect(differences({ ...PLAN, plays: [FIRST_BLOOD], enemyClears: [{ camp: 'raptors', at: 70 }] }).at(-1)).toBe(350)
+  it('full clear, then a 45s gank: free, the full 450 ahead from 3:00', () => {
+    expect(differences({ ...PLAN, plays: [AFTER_FULL_CLEAR] })).toEqual([0, 0, 450, 450, 450, 450])
+  })
+
+  it('the same gank while the enemy takes your Gromp at 2:30: 100 less', () => {
+    expect(differences({ ...PLAN, plays: [AFTER_FULL_CLEAR], enemyClears: GROMP_INVADED })).toEqual([0, 0, 350, 350, 350, 350])
   })
 
   it('a slow clearer with no time to spare loses a camp to the same gank', () => {
