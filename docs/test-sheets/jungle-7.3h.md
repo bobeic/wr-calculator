@@ -44,7 +44,7 @@ Also answer:
 | [ ] | Murk Wolves: respawn after the camp is cleared | 1:50 | your estimate | |
 | [ ] | Rift Scuttler: gold (without the stack bonus) | 85 gold | your estimate | |
 | [ ] | Rift Scuttler: XP (whole camp) | **measure** | - | |
-| [ ] | Rift Scuttler: respawn after it dies | 1:30 | your estimate | |
+| [ ] | Rift Scuttler: respawn after it dies | 2:00 | your estimate | |
 
 ## Epic monsters
 

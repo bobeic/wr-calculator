@@ -52,7 +52,7 @@ const campFacts: JungleFact[] = CAMPS.flatMap(([id, name]) => [
     : measure(`camp.${id}.firstSpawn`, `${name}: first spawn`, 'seconds',
       'No source gives the other camps\' first spawn (the Scuttler\'s is 1:35).'),
   id === 'scuttle'
-    ? estimate('camp.scuttle.respawn', 'Rift Scuttler: respawn after it dies', 90, 'seconds', 'maybe 1:30 for Scuttle.', RESPAWN_NOTE)
+    ? estimate('camp.scuttle.respawn', 'Rift Scuttler: respawn after it dies', 120, 'seconds', 'Scuttle takes 2 minutes to respawn.', RESPAWN_NOTE)
     : id === 'blue' || id === 'red'
       ? estimate(`camp.${id}.respawn`, `${name}: respawn after the camp is cleared`, 145, 'seconds',
         'maybe 2:25 for Blue and Red.', RESPAWN_NOTE)
