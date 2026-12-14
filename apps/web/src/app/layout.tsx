@@ -21,6 +21,7 @@ export const metadata = {
 export const viewport = { themeColor: '#070b14' }
 
 const NAV = [
+  { href: '/jungle/', label: 'Jungle' },
   { href: '/tier-list/', label: 'Tier list' },
   { href: '/champions/', label: 'Champions' },
   { href: '/items/', label: 'Items' },
