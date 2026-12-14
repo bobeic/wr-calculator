@@ -18,31 +18,31 @@ Also answer:
 
 | ✓ | What | Listed | Source | Reading |
 |---|---|---|---|---|
-| [ ] | Blue Sentinel: gold (whole camp, without the stack bonus)<br>_7.3 notes: "[Removed] Monster gold scaling", so one number should hold all game._ | **measure** | - | |
+| [ ] | Blue Sentinel: gold (whole camp, without the stack bonus)<br>_7.3 notes: "[Removed] Monster gold scaling", so one number should hold all game._ | 100 gold | your estimate | |
 | [ ] | Blue Sentinel: XP (whole camp) | **measure** | - | |
 | [ ] | Blue Sentinel: first spawn<br>_No source gives the other camps' first spawn (the Scuttler's is 1:35)._ | **measure** | - | |
 | [ ] | Blue Sentinel: respawn after the camp is cleared | **measure** | - | |
-| [ ] | Red Brambleback: gold (whole camp, without the stack bonus) | **measure** | - | |
+| [ ] | Red Brambleback: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Red Brambleback: XP (whole camp) | **measure** | - | |
 | [ ] | Red Brambleback: first spawn | **measure** | - | |
 | [ ] | Red Brambleback: respawn after the camp is cleared | **measure** | - | |
-| [ ] | Gromp: gold (whole camp, without the stack bonus) | **measure** | - | |
+| [ ] | Gromp: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Gromp: XP (whole camp) | **measure** | - | |
 | [ ] | Gromp: first spawn | **measure** | - | |
 | [ ] | Gromp: respawn after the camp is cleared | **measure** | - | |
-| [ ] | Krugs: gold (whole camp, without the stack bonus) | **measure** | - | |
+| [ ] | Krugs: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Krugs: XP (whole camp) | **measure** | - | |
 | [ ] | Krugs: first spawn | **measure** | - | |
 | [ ] | Krugs: respawn after the camp is cleared | **measure** | - | |
-| [ ] | Raptors: gold (whole camp, without the stack bonus) | **measure** | - | |
+| [ ] | Raptors: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Raptors: XP (whole camp) | **measure** | - | |
 | [ ] | Raptors: first spawn | **measure** | - | |
 | [ ] | Raptors: respawn after the camp is cleared | **measure** | - | |
-| [ ] | Murk Wolves: gold (whole camp, without the stack bonus) | **measure** | - | |
+| [ ] | Murk Wolves: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Murk Wolves: XP (whole camp) | **measure** | - | |
 | [ ] | Murk Wolves: first spawn | **measure** | - | |
 | [ ] | Murk Wolves: respawn after the camp is cleared | **measure** | - | |
-| [ ] | Rift Scuttler: gold (whole camp, without the stack bonus) | **measure** | - | |
+| [ ] | Rift Scuttler: gold (without the stack bonus) | 85 gold | your estimate | |
 | [ ] | Rift Scuttler: XP (whole camp) | **measure** | - | |
 | [ ] | Rift Scuttler: respawn after the camp is cleared | **measure** | - | |
 
@@ -75,8 +75,10 @@ Also answer:
 
 | ✓ | What | Listed | Source | Reading |
 |---|---|---|---|---|
-| [ ] | Champion kill: gold (no bounty on either side) | **measure** | - | |
-| [ ] | Assist: gold for one assister (no bounty)<br>_Also note how it splits with 2+ assisters._ | **measure** | - | |
+| [ ] | Champion kill: gold (no bounty on either side) | 300 gold | your estimate | |
+| [ ] | Assist with one assister: share of the kill gold<br>_Owner unsure: 30% or 33%._ | 33% | your estimate | |
+| [ ] | Assists with 2+ assisters: share of the kill gold, split between them | 50% | your estimate | |
+| [ ] | Passive gold per second<br>_Note when it starts._ | 3 gold | your estimate | |
 | [ ] | First blood: bonus gold on top of the kill | **measure** | - | |
 | [ ] | One full wave at 2:00 (3 melee + 3 caster): gold | **measure** | - | |
 | [ ] | One cannon wave at 8:00: gold | **measure** | - | |

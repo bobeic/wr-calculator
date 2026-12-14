@@ -22,6 +22,10 @@ type Unit = JungleFact['unit']
 const known = (key: string, since: string, label: string, value: number, unit: Unit, source: JungleSource,
   note?: string): JungleFact =>
   ({ key, since, label, value, unit, sources: [source], verifiedInGame: false, ...(note === undefined ? {} : { note }) })
+// The owner's rough recollection: used until measured, so it stays on the sheet.
+const estimate = (key: string, label: string, value: number, unit: Unit, quote: string, note?: string): JungleFact =>
+  ({ key, since: '7.3', label, value, unit, verifiedInGame: false, ...(note === undefined ? {} : { note }),
+    sources: [{ kind: 'estimate', date: '2026-12-14', quote: `Owner, from memory: ${quote}` }] })
 const fromOwner = (key: string, label: string, value: number, unit: Unit, quote: string, note?: string): JungleFact =>
   ({ key, since: '7.3', label, value, unit, sources: [owner(quote)], verifiedInGame: true, ...(note === undefined ? {} : { note }) })
 const measure = (key: string, label: string, unit: Unit, note?: string): JungleFact =>
@@ -33,8 +37,11 @@ const CAMPS = [
 ] as const
 
 const campFacts: JungleFact[] = CAMPS.flatMap(([id, name]) => [
-  measure(`camp.${id}.gold`, `${name}: gold (whole camp, without the stack bonus)`, 'gold',
-    '7.3 notes: "[Removed] Monster gold scaling", so one number should hold all game.'),
+  id === 'scuttle'
+    ? estimate('camp.scuttle.gold', 'Rift Scuttler: gold (without the stack bonus)', 85, 'gold', 'Scuttle is 85 gold flat.')
+    : estimate(`camp.${id}.gold`, `${name}: gold (whole camp, without the stack bonus)`, 100, 'gold',
+      'assume all camps are 100 gold flat except Scuttle.',
+      '7.3 notes: "[Removed] Monster gold scaling", so one number should hold all game.'),
   measure(`camp.${id}.xp`, `${name}: XP (whole camp)`, 'xp'),
   id === 'scuttle'
     ? fromOwner('camp.scuttle.firstSpawn', 'Rift Scuttler: first spawn', 95, 'seconds', 'Scuttle spawns at 1:35.',
@@ -70,8 +77,14 @@ const epicFacts: JungleFact[] = [
 ]
 
 const mapFacts: JungleFact[] = [
-  measure('map.kill.gold', 'Champion kill: gold (no bounty on either side)', 'gold'),
-  measure('map.assist.gold', 'Assist: gold for one assister (no bounty)', 'gold', 'Also note how it splits with 2+ assisters.'),
+  estimate('map.kill.gold', 'Champion kill: gold (no bounty on either side)', 300, 'gold',
+    'kills are 300 by default, which changes with bounty.'),
+  estimate('map.assist.soloShare', 'Assist with one assister: share of the kill gold', 0.33, 'ratio',
+    'either 30% or 33% of the kill gold if only one person assists.', 'Owner unsure: 30% or 33%.'),
+  estimate('map.assist.sharedShare', 'Assists with 2+ assisters: share of the kill gold, split between them', 0.5, 'ratio',
+    '50% of the kill gold split among everyone who got an assist.'),
+  estimate('map.passiveGoldPerSecond', 'Passive gold per second', 3, 'gold', 'passive gold is like 3 per second.',
+    'Note when it starts.'),
   measure('map.firstBlood.bonus', 'First blood: bonus gold on top of the kill', 'gold'),
   measure('minion.wave.goldAt2min', 'One full wave at 2:00 (3 melee + 3 caster): gold', 'gold'),
   measure('minion.wave.goldAt8min', 'One cannon wave at 8:00: gold', 'gold'),
