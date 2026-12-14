@@ -165,6 +165,11 @@ Steps once a name is chosen:
       Over 6 minutes: a fast clearer waits ~2 minutes for respawns, so a 30s first-blood gank after 3 camps ends the
       full 450 ahead (a 45s gank after the full clear is free; +350 if the enemy takes the respawned Gromp at 2:30 meanwhile); a slow clearer (25s per camp) never waits and
       ends +350.
+      Pathing: after the first clear the jungler takes whichever camp is up soonest (ties in route order), which
+      gives the owner's second clear: Gromp, Wolves, Raptors, Blue, then Krugs and Red. Owner: at that Blue the
+      enemy has usually taken theirs too, and it's the big decision: path back bot side (Krugs, Red), gank top, or
+      invade (a lesson, and a planner choice). 3 camps into mid usually follows a red-side start (Krugs, Red,
+      Raptors).
       Not yet: stacks (owner: later), XP (no values), Dragon buffs in gold, invade risk as a chance.
     - **Phase 2, site tools:** break-even gank calculator and jungle gold planner, state in the URL, unverified
       numbers labelled.

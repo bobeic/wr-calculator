@@ -15,7 +15,7 @@ export interface TimelinePlay {
 }
 
 export interface JunglePlan {
-  /** Camps in clear order; after the last, back to the first. */
+  /** Your camps, in the order you'd take them when several are up (the first clear's order). */
   route: readonly CampId[]
   /** Seconds from reaching a camp until reaching the next one: the clear plus the walk. */
   campSeconds: Partial<Record<CampId, number>>
@@ -50,23 +50,22 @@ export function simulateJungle(numbers: JungleNumbers, plan: JunglePlan): Timeli
   let total = 0
   let clears = 0
   let waited = 0
-  let next = 0
   let enemyGold = 0
   const invades = [...(plan.enemyClears ?? [])].sort((a, b) => a.at - b.at)
-  const stolen = new Set<CampId>()
   // Invades up to a time: a camp that's up then is theirs.
   const invadeUntil = (time: number) => {
     while (invades.length > 0 && invades[0].at <= time) {
       const { camp, at } = invades.shift()!
       if (!upAt.has(camp) || upAt.get(camp)! > at) continue
       upAt.set(camp, at + numbers.camps[camp].respawn)
-      stolen.add(camp)
       enemyGold += numbers.camps[camp].gold
       events.push({ at, label: `enemy took ${camp}`, gold: 0, total })
     }
   }
-  // ponytail: a fixed route order; a smarter jungler might skip a camp that's far from up. Add a greedy order if the
-  // lessons need it.
+  // Next camp: the one up soonest, ties in route order. From the owner's first clear (Gromp, Blue, Wolves, Raptors,
+  // Red, Krugs) that gives his second: Gromp, Wolves, Raptors, Blue, then Krugs and Red.
+  // ponytail: ignores walking distance between camps (it's inside campSeconds) and assumes you know about invades.
+  const nextCamp = () => plan.route.reduce((best, camp) => upAt.get(camp)! < upAt.get(best)! ? camp : best)
   while (t < plan.end) {
     const play = plays[0]
     if (play !== undefined && play.afterClears <= clears) {
@@ -76,14 +75,9 @@ export function simulateJungle(numbers: JungleNumbers, plan: JunglePlan): Timeli
       events.push({ at: t, label: play.label, gold: play.gold, total })
       continue
     }
-    const camp = plan.route[next % plan.route.length]
     const arrive = t
     invadeUntil(arrive)
-    if (stolen.delete(camp) && upAt.get(camp)! > arrive) {
-      // ponytail: you find it taken and walk on to the next camp; the walk past costs no time.
-      next += 1
-      continue
-    }
+    const camp = nextCamp()
     t = Math.max(t, upAt.get(camp)!)
     waited += t - arrive
     const seconds = plan.campSeconds[camp]
@@ -94,7 +88,6 @@ export function simulateJungle(numbers: JungleNumbers, plan: JunglePlan): Timeli
     upAt.set(camp, t + numbers.camps[camp].respawn)
     total += numbers.camps[camp].gold
     clears += 1
-    next += 1
     events.push({ at: t, label: camp, gold: numbers.camps[camp].gold, total })
   }
   invadeUntil(plan.end)
