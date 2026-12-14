@@ -94,7 +94,7 @@ const mapFacts: JungleFact[] = [
     '50% of the kill gold split among everyone who got an assist.'),
   estimate('map.passiveGoldPerSecond', 'Passive gold per second', 3, 'gold', 'passive gold is like 3 per second.',
     'Note when it starts.'),
-  measure('map.firstBlood.bonus', 'First blood: bonus gold on top of the kill', 'gold'),
+  estimate('map.firstBlood.gold', 'First blood: total gold for the kill', 450, 'gold', 'first blood is 450 gold.'),
   measure('minion.wave.goldAt2min', 'One full wave at 2:00 (3 melee + 3 caster): gold', 'gold'),
   measure('minion.wave.goldAt8min', 'One cannon wave at 8:00: gold', 'gold'),
   measure('minion.wave.goldAt14min', 'One cannon wave at 14:00: gold', 'gold'),

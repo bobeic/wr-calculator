@@ -80,7 +80,7 @@ Also answer:
 | [ ] | Assist with one assister: share of the kill gold<br>_Owner unsure: 30% or 33%._ | 33% | your estimate | |
 | [ ] | Assists with 2+ assisters: share of the kill gold, split between them | 50% | your estimate | |
 | [ ] | Passive gold per second<br>_Note when it starts._ | 3 gold | your estimate | |
-| [ ] | First blood: bonus gold on top of the kill | **measure** | - | |
+| [ ] | First blood: total gold for the kill | 450 gold | your estimate | |
 | [ ] | One full wave at 2:00 (3 melee + 3 caster): gold | **measure** | - | |
 | [ ] | One cannon wave at 8:00: gold | **measure** | - | |
 | [ ] | One cannon wave at 14:00: gold | **measure** | - | |
