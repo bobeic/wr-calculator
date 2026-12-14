@@ -125,7 +125,7 @@
       "base.mpperlevel": "49",
       "base.mpregen": "15",
       "base.mpregenperlevel": "0.9",
-      "base.spellblock": "30",
+      "base.spellblock": "34",
       "base.spellblockperlevel": "1.4",
       "e.MP": "50/50/50/50",
       "e.cd": "18/16/14/12",
@@ -1296,8 +1296,8 @@
       "w.基础伤害": "50"
     },
     "champion:graves": {
-      "base.armor": "35",
-      "base.armorperlevel": "4.5",
+      "base.armor": "40",
+      "base.armorperlevel": "5",
       "base.attack": "66",
       "base.attackspeed": "0.15",
       "base.attackspeedperlevel": "0.021",
@@ -1927,7 +1927,7 @@
       "base.mpperlevel": "65",
       "base.mpregen": "15",
       "base.mpregenperlevel": "1.3",
-      "base.spellblock": "38",
+      "base.spellblock": "34",
       "base.spellblockperlevel": "2",
       "e.MP": "70/75/80/85",
       "e.cd": "12/10/8/6",
@@ -3914,7 +3914,7 @@
       "q.强化生命值系数": "5%/5.5%/6%/6.5%",
       "q.最大生命值系数": "2.5%/3%/3.5%/4%",
       "q.移速降低": "15%/20%/25%/30%",
-      "r.cd": "110/100/90",
+      "r.cd": "120/110/100",
       "r.护盾": "170/340/510",
       "w.Resource": "20/20/20/20",
       "w.cd": "18/16/14/12",
@@ -4309,12 +4309,16 @@
       "q.MP": "55/55/55/55",
       "q.cd": "9/8/7/6",
       "q.cost": "55",
-      "q.二段基础伤害": "60/120/180/240",
-      "q.基础伤害": "40/60/80/100",
-      "q.移速降低": "20%/25%/30%/35%",
+      "q.二段爆炸伤害": "80/140/200/260",
+      "q.移速降低": "15%/20%/25%/30%",
+      "q.首次基础伤害": "40/70/100/130",
       "r.MP": "75/75/75",
       "r.cd": "80/55/30",
       "r.cost": "75",
+      "s5.MP": "65/65/65/65",
+      "s5.cd": "12/11/10/9",
+      "s5.cost": "65",
+      "s5.基础伤害": "80/140/200/260",
       "w.MP": "50/60/70/80",
       "w.cd": "12/10/8/6",
       "w.cost": "50",
@@ -5264,7 +5268,7 @@
     },
     "champion:yasuo": {
       "base.armor": "40",
-      "base.armorperlevel": "4.3",
+      "base.armorperlevel": "5.2",
       "base.attack": "58",
       "base.attackspeed": "0.2",
       "base.attackspeedperlevel": "0.04",
@@ -6030,7 +6034,7 @@
       "from": "caulfields-warhammer,caulfields-warhammer",
       "name": "星蚀",
       "price": "2900",
-      "stat.ad": "65"
+      "stat.ad": "60"
     },
     "item:edge-of-night": {
       "from": "jaurims-fist,long-sword,serrated-dirk",
@@ -6141,8 +6145,8 @@
       "from": "jaurims-fist,phage,ring-of-revelation",
       "name": "渴血战斧",
       "price": "3100",
-      "stat.ad": "40",
-      "stat.hp": "350"
+      "stat.ad": "45",
+      "stat.hp": "400"
     },
     "item:guardian-angel": {
       "from": "bf-sword,chain-vest",
@@ -6218,8 +6222,8 @@
     "item:hextech-rocketbelt": {
       "from": "amplifying-tome,hextech-alternator,kindlegem",
       "name": "海克斯科技火箭腰带",
-      "price": "2700",
-      "stat.hp": "250",
+      "price": "2650",
+      "stat.hp": "300",
       "stat.magicAttack": "70"
     },
     "item:hollow-radiance": {
@@ -6347,14 +6351,14 @@
       "name": "兰德里的苦痛面具",
       "price": "3000",
       "stat.hp": "300",
-      "stat.magicAttack": "70"
+      "stat.magicAttack": "60"
     },
     "item:lich-bane": {
       "from": "aether-wisp,amplifying-tome,sheen",
       "name": "巫妖之祸",
       "price": "2800",
       "stat.magicAttack": "100",
-      "stat.moveRate": "5"
+      "stat.moveRate": "6"
     },
     "item:locket-of-the-iron-solari": {
       "from": "cloth-armor,kindlegem,null-magic-mantle",
@@ -6444,7 +6448,7 @@
     "item:morellonomicon": {
       "from": "amplifying-tome,kindlegem,oblivion-orb",
       "name": "莫雷洛秘典",
-      "price": "2650",
+      "price": "2550",
       "stat.hp": "300",
       "stat.magicAttack": "75"
     },
@@ -6614,7 +6618,7 @@
     "item:rod-of-ages": {
       "from": "blasting-wand,catalyst-of-aeons",
       "name": "时光之杖",
-      "price": "2700",
+      "price": "2600",
       "stat.hp": "350",
       "stat.magicAttack": "50",
       "stat.mp": "400"
@@ -6939,6 +6943,6 @@
       "stat.magicAttack": "110"
     }
   },
-  "fileTime": "2026-11-09 19:30:44",
+  "fileTime": "2026-12-03 15:39:59",
   "version": "7.3"
 }

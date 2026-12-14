@@ -12,6 +12,11 @@ permissions:
   contents: write
   pull-requests: write
 
+# An explicit bash shell runs with pipefail, so a failed fetch piped into tee fails the step instead of passing empty.
+defaults:
+  run:
+    shell: bash
+
 jobs:
   update:
     runs-on: ubuntu-latest

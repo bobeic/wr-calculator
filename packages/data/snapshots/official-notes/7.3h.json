@@ -1,0 +1,446 @@
+{
+  "entries": [
+    {
+      "excluded": false,
+      "heading": "TRYNDAMERE",
+      "lines": [
+        {
+          "after": "10.5s",
+          "before": "12s",
+          "group": "Bloodlust",
+          "text": "Cooldown: 12s → 10.5s"
+        },
+        {
+          "after": "4",
+          "before": "2",
+          "group": "Spinning Slash",
+          "text": "Fury Gained per Enemy Hit: 2 → 4"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "FIZZ",
+      "lines": [
+        {
+          "after": "34",
+          "before": "30",
+          "group": "Base Stats",
+          "text": "Base Armor: 30 → 34"
+        },
+        {
+          "after": "8/7/6/5s",
+          "before": "10/9.5/9/8.5s",
+          "group": "Rending Wave",
+          "text": "Cooldown: 10/9.5/9/8.5s → 8/7/6/5s"
+        },
+        {
+          "after": "175/275/375 ~350/450/550 (Based on Distance)",
+          "before": "150/250/350 ~ 300/400/500 (Based on Distance)",
+          "group": "Chum the Waters",
+          "text": "Base Damage: 150/250/350 ~ 300/400/500 (Based on Distance) → 175/275/375 ~350/450/550 (Based on Distance)"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "VIEGO",
+      "lines": [
+        {
+          "after": "64",
+          "before": "60",
+          "group": "Base Stats",
+          "text": "Base Attack Damage: 60 → 64"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "LULU",
+      "lines": [
+        {
+          "after": "60 / 105 / 150 / 195 + 50% Ability Power",
+          "before": "50 / 85 / 120 / 155 + 30% Ability Power",
+          "group": "Glitterlance",
+          "text": "Damage: 50 / 85 / 120 / 155 + 30% Ability Power → 60 / 105 / 150 / 195 + 50% Ability Power"
+        },
+        {
+          "after": "16",
+          "before": "12",
+          "group": "Whimsy",
+          "text": "Projectile Speed: 12 → 16"
+        },
+        {
+          "after": "10 / 9.5 / 9 / 8.5s",
+          "before": "10 / 10 / 10 / 10s",
+          "group": "Help, Pix!",
+          "text": "Cooldown: 10 / 10 / 10 / 10s → 10 / 9.5 / 9 / 8.5s"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "TRISTANA",
+      "lines": [
+        {
+          "after": "5.75",
+          "before": "5.45",
+          "group": "Base Stats",
+          "text": "Base Attack Range: 5.45 → 5.75"
+        },
+        {
+          "after": "4.5",
+          "before": "5",
+          "group": "Base Stats",
+          "text": "Attack Damage per Level: 5 → 4.5"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "YUNARA",
+      "lines": [
+        {
+          "after": "10%",
+          "before": "8%",
+          "group": "Vow of the First Lands",
+          "text": "Bonus Damage on Critical Strike: 8% → 10%"
+        },
+        {
+          "after": "30% / 40% / 50% / 60%",
+          "before": "25% / 35% / 45% / 55%",
+          "group": "Cultivation of Spirit",
+          "text": "Attack Speed: 25% / 35% / 45% / 55% → 30% / 40% / 50% / 60%"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "NASUS",
+      "lines": [
+        {
+          "after": "6",
+          "before": "5",
+          "group": "Siphoning Strike",
+          "text": "Stacks: 5 → 6"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "HWEI",
+      "lines": [
+        {
+          "after": "600",
+          "before": "630",
+          "group": "Base Stats",
+          "text": "Base Health: 630 → 600"
+        },
+        {
+          "after": "10",
+          "before": "12",
+          "group": "Base Stats",
+          "text": "Base Mana Regen: 12 → 10"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "VLADIMIR",
+      "lines": [
+        {
+          "after": "34",
+          "before": "37",
+          "group": "Base Stats",
+          "text": "Base Armor: 37 → 34"
+        },
+        {
+          "after": "2%",
+          "before": "3%",
+          "group": "Tides of Blood",
+          "text": "Max Health Damage Ratio: 3% → 2%"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "NOCTURNE",
+      "lines": [
+        {
+          "after": "56",
+          "before": "54",
+          "group": "Base Stats",
+          "text": "Base Attack Damage: 54 → 56"
+        },
+        {
+          "after": "4",
+          "before": "5",
+          "group": "Base Stats",
+          "text": "Attack Damage per Level: 5 → 4"
+        },
+        {
+          "after": "20% at all levels",
+          "before": "20% / 25% / 30% / 35%",
+          "group": "Shroud of Darkness",
+          "text": "Slow: 20% / 25% / 30% / 35% → 20% at all levels"
+        },
+        {
+          "after": "110%",
+          "before": "120%",
+          "group": "Paranoia",
+          "text": "Bonus Attack Damage Ratio: 120% → 110%"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "REK'SAI",
+      "lines": [
+        {
+          "after": "3.5",
+          "before": "3.45",
+          "group": "Base Stats",
+          "text": "Movement Speed: 3.45 → 3.5"
+        },
+        {
+          "after": "0.2",
+          "before": "0.1",
+          "group": "Base Stats",
+          "text": "Attack Speed per Level: 0.1 → 0.2"
+        },
+        {
+          "after": "10% ~ 21% (based on level)",
+          "before": "9% ~ 18% (based on level)",
+          "group": "Fury of the Xer'Sai",
+          "text": "Healing: 9% ~ 18% (based on level) → 10% ~ 21% (based on level)"
+        },
+        {
+          "after": "10s",
+          "before": "5s",
+          "group": "Fury of the Xer'Sai",
+          "text": "Out-of-Combat Fury Decay: 5s → 10s"
+        },
+        {
+          "after": "3.5 / 3 / 2.5 / 2s",
+          "before": "4 / 3.5 / 3 / 2.5s",
+          "group": "Queen's Wrath (Unburrowed)",
+          "text": "Cooldown: 4 / 3.5 / 3 / 2.5s → 3.5 / 3 / 2.5 / 2s"
+        },
+        {
+          "after": "40%",
+          "before": "35%",
+          "group": "Queen's Wrath (Unburrowed)",
+          "text": "Attack Speed: 35% → 40%"
+        },
+        {
+          "after": "55 / 95 / 135 / 175 + 30% bonus Attack Damage",
+          "before": "55 / 90 / 125 / 160 + 25% bonus Attack Damage",
+          "group": "Prey Seeker (Burrowed)​",
+          "text": "Damage: 55 / 90 / 125 / 160 + 25% bonus Attack Damage → 55 / 95 / 135 / 175 + 30% bonus Attack Damage"
+        },
+        {
+          "after": "175 / 275 / 375 + 110% bonus Attack Damage + 15% / 20% / 25% of the target's Max Health",
+          "before": "150 / 250 / 350 + 100% bonus Attack Damage + 15% / 17.5% / 20% of the target's Max Health",
+          "group": "Void Rush",
+          "text": "Damage: 150 / 250 / 350 + 100% bonus Attack Damage + 15% / 17.5% / 20% of the target's Max Health → 175 / 275 / 375 + 110% bonus Attack Damage + 15% / 20% / 25% of the target's Max Health"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "Blade of the Ruined King",
+      "lines": [
+        {
+          "after": "9%",
+          "before": "8%",
+          "group": null,
+          "text": "Melee Damage: 8% → 9%"
+        }
+      ],
+      "section": "Items",
+      "source": "rich-text"
+    },
+    {
+      "excluded": false,
+      "heading": "Fated Ashes",
+      "lines": [
+        {
+          "after": "800",
+          "before": "900",
+          "group": null,
+          "text": "Price: 900 → 800"
+        },
+        {
+          "after": "30",
+          "before": "40",
+          "group": null,
+          "text": "Ability Power: 40 → 30"
+        }
+      ],
+      "section": "Items",
+      "source": "rich-text"
+    },
+    {
+      "excluded": false,
+      "heading": "Teleport",
+      "lines": [
+        {
+          "after": "180s",
+          "before": "150s",
+          "group": null,
+          "text": "Cooldown: 150s → 180s"
+        }
+      ],
+      "section": "Spells",
+      "source": "rich-text"
+    },
+    {
+      "excluded": false,
+      "heading": "Bounty System",
+      "lines": [
+        {
+          "after": "30",
+          "before": "Gold from minions, monsters, support items, Smite, and similar sources needed to add 1 gold to the bounty: 25",
+          "group": null,
+          "text": "Positive Bounty / Neutral State:Gold from minions, monsters, support items, Smite, and similar sources needed to add 1 gold to the bounty: 25 → 30"
+        },
+        {
+          "after": "4",
+          "before": "3.5",
+          "group": null,
+          "text": "Gold from kills and assists needed to add 1 gold to the bounty: 3.5 → 4"
+        },
+        {
+          "after": null,
+          "before": null,
+          "group": null,
+          "text": "Raised the thresholds for all bounty tiers."
+        }
+      ],
+      "section": "Battlefield",
+      "source": "rich-text"
+    },
+    {
+      "excluded": true,
+      "heading": "Champion Balance Changes",
+      "lines": [
+        {
+          "after": "75",
+          "before": "100",
+          "group": null,
+          "text": "Bonus Attack Range: 100 → 75"
+        },
+        {
+          "after": "1s",
+          "before": "2s",
+          "group": null,
+          "text": "Meep Recharge Cooldown Reduction per Basic Attack: 2s → 1s"
+        },
+        {
+          "after": "85%",
+          "before": "75%",
+          "group": null,
+          "text": "Damage Taken: 75% → 85%"
+        },
+        {
+          "after": "80%",
+          "before": "70%",
+          "group": null,
+          "text": "Damage Taken: 70% → 80%"
+        },
+        {
+          "after": "80%",
+          "before": "70%",
+          "group": null,
+          "text": "Damage Taken: 70% → 80%"
+        },
+        {
+          "after": "90%",
+          "before": "100%",
+          "group": null,
+          "text": "Ability Cooldown: 100% → 90%"
+        },
+        {
+          "after": "110%",
+          "before": "105%",
+          "group": null,
+          "text": "Damage Dealt: 105% → 110%"
+        },
+        {
+          "after": "80%",
+          "before": "70%",
+          "group": null,
+          "text": "Damage Taken: 70% → 80%"
+        }
+      ],
+      "section": "AAA ARAM",
+      "source": "rich-text"
+    },
+    {
+      "excluded": true,
+      "heading": "Warwick",
+      "lines": [
+        {
+          "after": null,
+          "before": null,
+          "group": null,
+          "text": "Warwick builds energy when he casts his 3rd ability. Once fully charged, releasing the ability can fear nearby enemies."
+        },
+        {
+          "after": null,
+          "before": null,
+          "group": null,
+          "text": "When Warwick activates the second cast of his 3rd ability and gains damage reduction, his body becomes enveloped in energy."
+        }
+      ],
+      "section": "Skin VFX Improvements",
+      "source": "rich-text"
+    },
+    {
+      "excluded": true,
+      "heading": "Vayne",
+      "lines": [
+        {
+          "after": null,
+          "before": null,
+          "group": null,
+          "text": "Adjusted the starting position of basic attack projectiles."
+        },
+        {
+          "after": null,
+          "before": null,
+          "group": null,
+          "text": "Improved the timing of basic attack visual effects."
+        }
+      ],
+      "section": "Skin VFX Improvements",
+      "source": "rich-text"
+    }
+  ],
+  "patch": "7.3h",
+  "published": "2026-12-09T10:00:00.000Z",
+  "title": "Wild Rift Patch Notes 7.3h",
+  "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/"
+}
