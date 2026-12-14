@@ -174,8 +174,12 @@ Steps once a name is chosen:
       full clear); recall 6s channel + ~15s walk to the first camp (owner's estimate, `map.recall.*`). `atEnd` says where you
       are at the end (clearing, waiting, away) and when each camp is up, e.g. for the 6:00 objectives.
       Not yet: stacks (owner: later), XP (no values), Dragon buffs in gold, invade risk as a chance.
-    - **Phase 2, site tools:** break-even gank calculator and jungle gold planner, state in the URL, unverified
-      numbers labelled.
+    - **Phase 2, site tools: done.** One page, `/jungle/` ("Jungle" first in the nav; owner chose one planner over
+      two tools, 2026-12-14): side, "six camps done by", Scuttle time, recall after the full clear, ganks (after N
+      camps, time away, first blood / kill / assist) each with its farm cost by 6:00 and break-even chance, and enemy
+      invades. Lead view: a 0:00-6:00 timeline, plan over pure farm; then totals at 6:00, where you are and which
+      camps are up, gold by minute, a step-by-step list, and a collapsed "Numbers" panel (defaults with their
+      source, editable). State in the URL (`apps/web/src/lib/jungle-plan.ts`).
     - **Phase 3, lessons hub:** `content/lessons/jungle/<slug>.md` at `/learn/jungle/<slug>/` plus an index; each
       lesson has the text, an optional YouTube embed with timestamps, a "one thing to remember" box, and links to the
       tools and numbers it uses. Ten stubs (titles and outline only, behind a `draft` flag so they don't go live

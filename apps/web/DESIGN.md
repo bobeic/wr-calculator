@@ -194,6 +194,12 @@ are authored on a 24px grid with a 1.6 stroke.
 - **Ability row**: 56px icon with a gold key badge (Q/W/E/R/Passive), name, paragraphs; rows separated by hairlines in
   one panel.
 - **Table** (`StatTable`): raised panel, hairline rows, right-aligned numbers.
+- **Jungle timeline** (`/jungle/`, the planner's lead): a raised panel with a 0:00-6:00 axis and two tracks, "Your plan"
+  over "Pure farm" (dimmed). Camps are surface-2 blocks with short names (Grom, Blue, Wolf, Rapt, Red, Krug, Scut),
+  ganks gold blocks with dark ink, recalls outlined in muted, waiting a thin hatched strip; an enemy invade is a 2px red
+  line, named in the key. Blocks slide (220ms) when the plan changes. Scrolls sideways under 760px; the step-by-step
+  list below is the accessible version. Results beside the plays: three totals with a gold hairline above, camp chips
+  (up ones washed cyan), and a gold-by-minute table.
 
 ## Do's and Don'ts
 

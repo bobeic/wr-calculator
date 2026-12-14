@@ -9,7 +9,7 @@ export const dynamic = 'force-static'
 export default function sitemap(): MetadataRoute.Sitemap {
   const dataset = getPatchDataset(CURRENT_PATCH)
   const paths = [
-    '/', '/tier-list/', '/champions/', '/items/', '/runes/', '/patches/', '/patches/cn-preview/', '/calculator/',
+    '/', '/tier-list/', '/champions/', '/items/', '/runes/', '/patches/', '/patches/cn-preview/', '/calculator/', '/jungle/',
     ...dataset.champions.map((champion) => championHref(champion.id)),
     ...dataset.items.map((item) => itemHref(item.id)),
     ...PATCH_IDS.map(patchHref),
