@@ -5,7 +5,7 @@ import type { CnStatsSnapshot } from '../types'
 export const CN_STATS: CnStatsSnapshot = {
  "source": "https://mlol.qt.qq.com/go/lgame_battle_info/hero_rank_list_v2",
  "statDate": "2026-12-13",
- "fetchedAt": "2026-12-14T12:00:34.083Z",
+ "fetchedAt": "2026-12-14T21:11:27.175Z",
  "cnVersion": "7.3",
  "ranks": {
   "all": {
