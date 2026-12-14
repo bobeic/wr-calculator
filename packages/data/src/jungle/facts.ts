@@ -31,6 +31,9 @@ const fromOwner = (key: string, label: string, value: number, unit: Unit, quote:
 const measure = (key: string, label: string, unit: Unit, note?: string): JungleFact =>
   ({ key, since: '7.3', label, value: null, unit, sources: [], verifiedInGame: false, ...(note === undefined ? {} : { note }) })
 
+// Searched 2026-12-14: no source covers respawns since the 7.3 overhaul, and they disagree.
+const RESPAWN_NOTE = 'No reliable source. wildriftmeta\'s 2026 pathing guide says 2:30 for every camp; 2020-21 guides say 1:30 for small camps, 2:30 for buffs and 2:00 for the Scuttler.'
+
 const CAMPS = [
   ['blue', 'Blue Sentinel'], ['red', 'Red Brambleback'], ['gromp', 'Gromp'], ['krugs', 'Krugs'],
   ['raptors', 'Raptors'], ['wolves', 'Murk Wolves'], ['scuttle', 'Rift Scuttler'],
@@ -48,7 +51,13 @@ const campFacts: JungleFact[] = CAMPS.flatMap(([id, name]) => [
       'Riot\'s 7.3 notes say "The first spawn has been moved to 1: 30."')
     : measure(`camp.${id}.firstSpawn`, `${name}: first spawn`, 'seconds',
       'No source gives the other camps\' first spawn (the Scuttler\'s is 1:35).'),
-  measure(`camp.${id}.respawn`, `${name}: respawn after the camp is cleared`, 'seconds'),
+  id === 'scuttle'
+    ? estimate('camp.scuttle.respawn', 'Rift Scuttler: respawn after it dies', 90, 'seconds', 'maybe 1:30 for Scuttle.', RESPAWN_NOTE)
+    : id === 'blue' || id === 'red'
+      ? estimate(`camp.${id}.respawn`, `${name}: respawn after the camp is cleared`, 145, 'seconds',
+        'maybe 2:25 for Blue and Red.', RESPAWN_NOTE)
+      : estimate(`camp.${id}.respawn`, `${name}: respawn after the camp is cleared`, 110, 'seconds',
+        'I believe it is 1:50 for regular camps.', RESPAWN_NOTE),
 ])
 
 const EPICS = [['dragon', 'Elemental Dragon'], ['elder', 'Elder Dragon'], ['herald', 'Rift Herald'], ['baron', 'Baron Nashor']] as const
