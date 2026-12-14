@@ -84,7 +84,7 @@ describe('compareWithFarming (first 6 minutes)', () => {
 })
 
 describe('recalls and the end state', () => {
-  const RECALL = { label: 'recall', afterClears: 7, seconds: 30, gold: 0, routine: true }
+  const RECALL = { label: 'recall', afterClears: 7, seconds: 6 + 15, gold: 0, routine: true } // owner: channel + walk
 
   it('a routine recall stays in the pure-farm line, so only the gank is compared', () => {
     const rows = compareWithFarming(N, { ...PLAN, plays: [RECALL] })

@@ -91,6 +91,8 @@ const mapFacts: JungleFact[] = [
     'either 30% or 33% of the kill gold if only one person assists.', 'Owner unsure: 30% or 33%.'),
   estimate('map.assist.sharedShare', 'Assists with 2+ assisters: share of the kill gold, split between them', 0.5, 'ratio',
     '50% of the kill gold split among everyone who got an assist.'),
+  estimate('map.recall.channel', 'Recall: channel time', 6, 'seconds', 'the recall takes 6 seconds.'),
+  estimate('map.recall.walkToJungle', 'Recall: walk from base to your first camp', 15, 'seconds', 'the walking is like 15 seconds.'),
   estimate('map.passiveGoldPerSecond', 'Passive gold per second', 3, 'gold', 'passive gold is like 3 per second.',
     'Note when it starts.'),
   estimate('map.firstBlood.gold', 'First blood: total gold for the kill', 450, 'gold', 'first blood is 450 gold.'),
