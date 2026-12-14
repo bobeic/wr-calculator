@@ -155,7 +155,15 @@ Steps once a name is chosen:
       so a gank while camps respawn is free. `scorePlay` gives the break-even chance by own gold (follow-up discount
       0.5, optional fail cost), the team swing as information and a flag for plays that lose the team gold; also
       kill/assist gold, plate decay, Herald gold, the lane gold cut. Every answer carries its working.
-      Not yet: stacks (owner: later), XP (no values), Dragon buffs in gold, clear-time limits on the wage.
+      Owner's correction: a delayed camp isn't lost, you take it later, so `campDelayCost` is only an upper bound.
+      The real figure is `simulateJungle` / `compareWithFarming` (`packages/calc/src/jungle/timeline.ts`): the route
+      second by second (clear + walk per camp, waits for respawns, plays slotted in after N clears), gold by minute
+      against pure farming. Owner's route: Gromp, Blue, Wolves, Raptors, Red, Krugs, Scuttle; six camps done by
+      ~1:35-1:45, Scuttle by ~2:00, then gank or reset to Gromp. On the estimates a fast clearer spends over a third
+      of the game waiting for respawns, so a 30s first-blood gank after 3 camps ends the full 450 ahead; a slow
+      clearer (25s per camp, no waiting) loses about one camp of it for good.
+      Not yet: stacks (owner: later), XP (no values), Dragon buffs in gold. Camp first spawns are unknown (0:25 is
+      assumed in tests).
     - **Phase 2, site tools:** break-even gank calculator and jungle gold planner, state in the URL, unverified
       numbers labelled.
     - **Phase 3, lessons hub:** `content/lessons/jungle/<slug>.md` at `/learn/jungle/<slug>/` plus an index; each

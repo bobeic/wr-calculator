@@ -48,8 +48,8 @@ export interface CampTimer { camp: CampId, /** Seconds until it's up; 0 if it's 
  * while you're away is taken late, and every later clear of it slides back by the same delay.
  */
 export function campDelayCost(numbers: JungleNumbers, seconds: number, camps: readonly CampTimer[]): Worked {
-  // ponytail: prices the delay at the camp's on-cooldown rate (gold ÷ respawn), i.e. for a game long enough that the
-  // lost clear never comes back; ignores that you can only stand at one camp at a time.
+  // ponytail: a quick upper bound. It prices the delay at the camp's on-cooldown rate (gold ÷ respawn) and assumes
+  // you never catch up; a jungler who'd have waited for respawns anyway does. simulateJungle gives the real figure.
   const steps = camps.map(({ camp, upIn }): Step => {
     const { gold, respawn } = numbers.camps[camp]
     const delay = Math.max(0, seconds - upIn)
