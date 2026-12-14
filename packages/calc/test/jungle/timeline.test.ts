@@ -4,7 +4,7 @@ import type { JunglePlan } from '../../src/jungle/timeline'
 import type { CampId, JungleNumbers } from '../../src/jungle/gold-model'
 
 // The owner's estimates (2026-12-14) and route: Gromp, Blue, Wolves, Raptors, Red, Krugs, then Scuttle; six camps
-// done by ~1:40 and Scuttle by ~2:00. Camp first spawns aren't known yet: 0:25 is assumed here.
+// done by ~1:40 and Scuttle by ~2:00. Camps first spawn at 0:20, Scuttle at 1:35.
 const N: JungleNumbers = {
   camps: {
     blue: { gold: 100, respawn: 145 }, red: { gold: 100, respawn: 145 },
@@ -20,9 +20,9 @@ const ROUTE: CampId[] = ['gromp', 'blue', 'wolves', 'raptors', 'red', 'krugs', '
 const each = (seconds: number, scuttle: number) =>
   Object.fromEntries(ROUTE.map((camp) => [camp, camp === 'scuttle' ? scuttle : seconds])) as Record<CampId, number>
 const PLAN: JunglePlan = {
-  route: ROUTE, start: 25, end: 600,
+  route: ROUTE, start: 20, end: 360,
   campSeconds: each(12.5, 20),
-  firstSpawn: { ...each(25, 95) },
+  firstSpawn: { ...each(20, 95) },
 }
 const FIRST_BLOOD = { label: 'gank mid, first blood', afterClears: 3, seconds: 30, gold: 450 }
 
@@ -30,29 +30,42 @@ describe('simulateJungle', () => {
   it('clears the first route on time and waits for camps that are respawning', () => {
     const run = simulateJungle(N, PLAN)
     expect(run.events.slice(0, 7).map((e) => [e.label, e.at])).toEqual([
-      ['gromp', 37.5], ['blue', 50], ['wolves', 62.5], ['raptors', 75], ['red', 87.5], ['krugs', 100], ['scuttle', 120],
+      ['gromp', 32.5], ['blue', 45], ['wolves', 57.5], ['raptors', 70], ['red', 82.5], ['krugs', 95], ['scuttle', 115],
     ])
     expect(run.goldAt(120)).toBe(685)
-    // Back at Gromp at 2:00, but it's up at 37.5 + 110 = 147.5.
-    expect(run.events[7]).toMatchObject({ label: 'gromp', at: 160 })
+    // Back at Gromp at 1:55, but it's up at 32.5 + 110 = 2:22.5.
+    expect(run.events[7]).toMatchObject({ label: 'gromp', at: 155 })
     expect(run.waited).toBeGreaterThan(0)
+  })
+
+  it('an invade takes a camp that is up, and you skip it', () => {
+    const run = simulateJungle(N, { ...PLAN, plays: [FIRST_BLOOD], enemyClears: [{ camp: 'raptors', at: 70 }] })
+    expect(run.enemyGold).toBe(100)
+    expect(run.events.map((e) => e.label).slice(3, 6)).toEqual(['enemy took raptors', 'gank mid, first blood', 'red'])
+    expect(run.events.map((e) => e.total)).toEqual([...run.events.map((e) => e.total)].sort((a, b) => a - b))
+  })
+
+  it('an invade on a camp you already took finds nothing', () => {
+    expect(simulateJungle(N, { ...PLAN, enemyClears: [{ camp: 'gromp', at: 60 }] }).enemyGold).toBe(0)
   })
 })
 
-describe('compareWithFarming', () => {
-  it('3 camps into a first-blood gank: a camp or two late at times, never a camp lost for good', () => {
-    const rows = compareWithFarming(N, { ...PLAN, end: 1500, plays: [FIRST_BLOOD] })
-    expect(rows.find((r) => r.minute === 2)!.difference).toBe(450 - 100 - 85) // Krugs and Scuttle not taken yet
-    const later = rows.filter((r) => r.minute >= 2).map((r) => r.difference)
-    expect(Math.max(...later)).toBe(450)
-    expect(Math.min(...later)).toBeGreaterThanOrEqual(250) // at worst two small camps behind
-    expect(rows.at(-1)!.difference).toBe(450)
+describe('compareWithFarming (first 6 minutes)', () => {
+  const differences = (plan: JunglePlan) => compareWithFarming(N, plan).map((r) => r.difference)
+
+  it('3 camps into a first-blood gank: a camp or two late at times, the full 450 ahead at 6:00', () => {
+    expect(differences({ ...PLAN, plays: [FIRST_BLOOD] })).toEqual([0, 265, 450, 350, 265, 450])
+    // The 30s away came out of time spent waiting for respawns.
+    expect(simulateJungle(N, { ...PLAN, plays: [FIRST_BLOOD] }).waited).toBe(simulateJungle(N, PLAN).waited - 30)
   })
 
-  it('a slow clearer with no time to spare really loses camps to the same gank', () => {
+  it('the same gank while the enemy takes your Raptors: 100 less', () => {
+    expect(differences({ ...PLAN, plays: [FIRST_BLOOD], enemyClears: [{ camp: 'raptors', at: 70 }] }).at(-1)).toBe(350)
+  })
+
+  it('a slow clearer with no time to spare loses a camp to the same gank', () => {
     const slow = { ...PLAN, campSeconds: each(25, 30) }
-    const rows = compareWithFarming(N, { ...slow, plays: [FIRST_BLOOD] })
     expect(simulateJungle(N, slow).waited).toBe(0)
-    expect(rows.at(-1)!.difference).toBeLessThan(450)
+    expect(differences({ ...slow, plays: [FIRST_BLOOD] }).at(-1)).toBe(350)
   })
 })

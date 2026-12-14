@@ -21,27 +21,27 @@ Also answer:
 |---|---|---|---|---|
 | [ ] | Blue Sentinel: gold (whole camp, without the stack bonus)<br>_7.3 notes: "[Removed] Monster gold scaling", so one number should hold all game._ | 100 gold | your estimate | |
 | [ ] | Blue Sentinel: XP (whole camp) | **measure** | - | |
-| [ ] | Blue Sentinel: first spawn<br>_No source gives the other camps' first spawn (the Scuttler's is 1:35)._ | **measure** | - | |
+| [ ] | Blue Sentinel: first spawn | 0:20 | your estimate | |
 | [ ] | Blue Sentinel: respawn after the camp is cleared<br>_No reliable source. wildriftmeta's 2026 pathing guide says 2:30 for every camp; 2020-21 guides say 1:30 for small camps, 2:30 for buffs and 2:00 for the Scuttler._ | 2:25 | your estimate | |
 | [ ] | Red Brambleback: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Red Brambleback: XP (whole camp) | **measure** | - | |
-| [ ] | Red Brambleback: first spawn | **measure** | - | |
+| [ ] | Red Brambleback: first spawn | 0:20 | your estimate | |
 | [ ] | Red Brambleback: respawn after the camp is cleared | 2:25 | your estimate | |
 | [ ] | Gromp: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Gromp: XP (whole camp) | **measure** | - | |
-| [ ] | Gromp: first spawn | **measure** | - | |
+| [ ] | Gromp: first spawn | 0:20 | your estimate | |
 | [ ] | Gromp: respawn after the camp is cleared | 1:50 | your estimate | |
 | [ ] | Krugs: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Krugs: XP (whole camp) | **measure** | - | |
-| [ ] | Krugs: first spawn | **measure** | - | |
+| [ ] | Krugs: first spawn | 0:20 | your estimate | |
 | [ ] | Krugs: respawn after the camp is cleared | 1:50 | your estimate | |
 | [ ] | Raptors: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Raptors: XP (whole camp) | **measure** | - | |
-| [ ] | Raptors: first spawn | **measure** | - | |
+| [ ] | Raptors: first spawn | 0:20 | your estimate | |
 | [ ] | Raptors: respawn after the camp is cleared | 1:50 | your estimate | |
 | [ ] | Murk Wolves: gold (whole camp, without the stack bonus) | 100 gold | your estimate | |
 | [ ] | Murk Wolves: XP (whole camp) | **measure** | - | |
-| [ ] | Murk Wolves: first spawn | **measure** | - | |
+| [ ] | Murk Wolves: first spawn | 0:20 | your estimate | |
 | [ ] | Murk Wolves: respawn after the camp is cleared | 1:50 | your estimate | |
 | [ ] | Rift Scuttler: gold (without the stack bonus) | 85 gold | your estimate | |
 | [ ] | Rift Scuttler: XP (whole camp) | **measure** | - | |

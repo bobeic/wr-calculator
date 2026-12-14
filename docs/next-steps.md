@@ -159,11 +159,13 @@ Steps once a name is chosen:
       The real figure is `simulateJungle` / `compareWithFarming` (`packages/calc/src/jungle/timeline.ts`): the route
       second by second (clear + walk per camp, waits for respawns, plays slotted in after N clears), gold by minute
       against pure farming. Owner's route: Gromp, Blue, Wolves, Raptors, Red, Krugs, Scuttle; six camps done by
-      ~1:35-1:45, Scuttle by ~2:00, then gank or reset to Gromp. On the estimates a fast clearer spends over a third
-      of the game waiting for respawns, so a 30s first-blood gank after 3 camps ends the full 450 ahead; a slow
-      clearer (25s per camp, no waiting) loses about one camp of it for good.
-      Not yet: stacks (owner: later), XP (no values), Dragon buffs in gold. Camp first spawns are unknown (0:25 is
-      assumed in tests).
+      ~1:35-1:45, Scuttle by ~2:00, then gank or reset to Gromp. Camps first spawn at 0:20 (owner). Invades are
+      in too (`enemyClears`: the enemy takes a camp that's up, gets its gold, and you skip it). The owner wants the
+      examples kept to the first 6 minutes, the most consistent part of the game before objectives.
+      Over 6 minutes: a fast clearer waits ~2 minutes for respawns, so a 30s first-blood gank after 3 camps ends the
+      full 450 ahead (+350 if the enemy takes Raptors meanwhile); a slow clearer (25s per camp) never waits and
+      ends +350.
+      Not yet: stacks (owner: later), XP (no values), Dragon buffs in gold, invade risk as a chance.
     - **Phase 2, site tools:** break-even gank calculator and jungle gold planner, state in the URL, unverified
       numbers labelled.
     - **Phase 3, lessons hub:** `content/lessons/jungle/<slug>.md` at `/learn/jungle/<slug>/` plus an index; each
