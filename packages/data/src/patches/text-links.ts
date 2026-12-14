@@ -78,8 +78,8 @@ export const ITEM_TEXT_LINKS: Record<string, ItemTextLinks> = {
   'ludens-echo': {
     links: [
       // One target hit: the base plus the bonus for each of the other targets it could have hit.
-      { effectId: 'ludens-echo-echo', path: 'damage', capture: [/deals (\d+) \+ [\d.]+% Ability Power magic damage to the primary/, /up to (\d+) other/, /an additional (\d+) \+/], value: ([base, others, extra]) => base + others * extra },
-      { effectId: 'ludens-echo-echo', path: 'ratios[0].value', capture: [/deals \d+ \+ ([\d.]+)% Ability Power magic damage to the primary/, /up to (\d+) other/, /an additional \d+ \+ ([\d.]+)% Ability Power/], value: ([base, others, extra]) => (base + others * extra) / 100 },
+      { effectId: 'ludens-echo-echo', path: 'damage', capture: [/deals (\d+) \+ [\d.]+% Ability Power magic damage to the primary/, /up to (\d+) other/, /an additional ([\d.]+) \+/], value: ([base, others, extra]) => base + others * extra },
+      { effectId: 'ludens-echo-echo', path: 'ratios[0].value', capture: [/deals \d+ \+ ([\d.]+)% Ability Power magic damage to the primary/, /up to (\d+) other/, /an additional [\d.]+ \+ ([\d.]+)% Ability Power/], value: ([base, others, extra]) => (base + others * extra) / 100 },
       { effectId: 'ludens-echo-echo', path: 'cooldownSeconds', capture: [/\((\d+) second Cooldown\)/] },
     ],
   },

@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest'
 import { ItemSchema } from '@wr-calc/schema'
 import type { Provenance } from '@wr-calc/schema'
 import { mapItem, mapItemStats, passiveNames } from '../../scripts/wrpocket/map-item'
+import { RawItemSchema } from '../../scripts/wrpocket/raw-schemas'
 import type { RawItem } from '../../scripts/wrpocket/raw-schemas'
 
 const PROVENANCE: Provenance = { source: 'wiki', patch: '7.3', verifiedInGame: false }
@@ -114,5 +115,13 @@ describe('passiveNames', () => {
     const mapped = mapItem(rawItem({ description: { en: "Sterak's Fury: Gain a shield." } }), new Map(), PROVENANCE)
     expect(mapped.value.uniquePassives).toEqual(["Sterak's Fury"])
     expect(mapItem(rawItem({}), new Map(), PROVENANCE).value.uniquePassives).toBeUndefined()
+  })
+})
+
+describe('RawItemSchema', () => {
+  it('rebuilds category from the 7.3h categories list, keeping an existing category', () => {
+    const base = { id: 'x', name: { en: 'X' }, description: { en: '' }, price: '1', numeric_stats: {}, tier: 'basic', components: [] }
+    expect(RawItemSchema.parse({ ...base, categories: ['magic', 'support'] }).category).toEqual({ en: 'Magic' })
+    expect(RawItemSchema.parse({ ...base, category: { en: 'Boots' }, categories: ['magic'] }).category).toEqual({ en: 'Boots' })
   })
 })

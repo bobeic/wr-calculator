@@ -10,7 +10,15 @@ export const RawMetaSchema = z.object({
   sources: z.record(z.string(), z.string()).optional(),
 }).passthrough()
 
-export const RawItemSchema = z.object({
+// wrpocket swapped `category` ({ en: 'Magic' }) for `categories` (['magic', 'support']) by 7.3h; the first entry,
+// capitalised, matched the old category on all 171 items, so rebuild it rather than touch everything downstream.
+const withCategory = (raw: unknown): unknown => {
+  if (typeof raw !== 'object' || raw === null || 'category' in raw || !('categories' in raw)) return raw
+  const first = Array.isArray(raw.categories) ? raw.categories[0] : undefined
+  return typeof first === 'string' ? { ...raw, category: { en: first.charAt(0).toUpperCase() + first.slice(1) } } : raw
+}
+
+export const RawItemSchema = z.preprocess(withCategory, z.object({
   id: z.string(),
   name: LocalizedSchema,
   description: LocalizedSchema,
@@ -19,7 +27,7 @@ export const RawItemSchema = z.object({
   category: LocalizedSchema,
   tier: z.string(),
   components: z.array(z.string()),
-}).passthrough()
+}).passthrough())
 
 const SourceIdSchema = z.union([z.string(), z.number()]).transform(String)
 
