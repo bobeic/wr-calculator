@@ -17,7 +17,10 @@ damage calculator to dig into build maths.
 
 A coaching site first (owner's direction, 2026-10-04): in-depth guides written from the owner's own knowledge, starting
 with jungle (gank timing, objectives), and later an AI coach that answers only from those guides and the site's data.
-Around that, the reference pages: CN-server tier list and win rates, champion pages with CN Diamond+ builds, items, runes,
+The jungle course is built on one model (2026-12-14): the best play is the one worth the
+most gold to the jungler, with time priced at a full clear's gold per minute; lessons, a gank break-even calculator
+and a jungle gold planner all use it, and every jungle number carries its source (patch notes, guide site or the
+owner's measurement). Videos and shorts are made from the same material. Around that, the reference pages: CN-server tier list and win rates, champion pages with CN Diamond+ builds, items, runes,
 patch notes with every changed value, and a build damage calculator. Success is a ranked player getting a confident
 pick-and-build answer in seconds, and coming back each patch.
 
@@ -66,4 +69,5 @@ kit. No user counts, testimonials or accuracy claims exist; most modelled values
 - Answer "what do I pick and build" first; depth is one click away, never in the way.
 - Show the source and date of every number (CN ranked, patch, refresh date).
 - Never claim more certainty than the data has.
+- No live player data (account lookups, match history): there is no official Wild Rift API.
 - Fast and readable on any device.

@@ -11,6 +11,7 @@
     "cn-builds:update": "tsx scripts/cn-builds-update.ts",
     "cn-preview:update": "tsx scripts/cn-preview-update.ts",
     "test-sheet": "tsx scripts/test-sheet.ts",
+    "jungle-sheet": "tsx scripts/jungle-sheet.ts",
     "art:update": "tsx scripts/art-update.ts"
   },
   "main": "./src/index.ts",

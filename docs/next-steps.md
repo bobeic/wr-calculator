@@ -127,6 +127,42 @@ Steps once a name is chosen:
    - AI coach: a chat on the site that knows the guides and data and can run the calculator as a tool. Needs a small
      server (e.g. a Cloudflare Worker) holding an Anthropic API key, with per-visitor rate limits. Waiting on the
      owner: accounts, a monthly budget, and some guides for it to know.
+10. **Jungle course: the gold model** (owner, 2026-12-14). The jungle is taught as one idea: the best play is
+    the one worth the most gold. Unit: gold per minute of the jungler's time, with a full clear's GPM (walking
+    included) as the baseline wage. A play's cost is its time × that wage plus camps lost or respawning late; its
+    value is the expected gold; a gank breaks even at kill chance = cost ÷ gold if it works. Plays are scored by the
+    jungler's **own** gold (solo queue teammates are unreliable): plays that need teammates are discounted by a
+    follow-up chance (default 50%), a play that clearly loses the team gold (a Dragon for a camp) is never
+    recommended, and the team gold swing is shown next to each play as information. XP is tracked from the start.
+    Guides come from the owner's answers in chat (no usable stream transcripts). One PR per phase, owner reviews each.
+    - **Phase 0, jungle data: done (this PR).** `packages/data/src/jungle/` holds every jungle number per patch
+      (`JungleFact` in `packages/schema/src/jungle.ts`: value, source kind patch-notes / guide-site / measured, URL,
+      date, quote); `jungleValue(patch, key)` resolves the live one. Values not in any source are `null`.
+      `pnpm --filter @wr-calc/data jungle-sheet` prints the measurement sheet (`docs/test-sheets/jungle-7.3h.md`).
+      Found while sourcing: stack gold went 45 (7.3) → 30 (7.3f), but 7.3f's notes say "40 → 30" and no notes record
+      45 → 40; the official notes give a 1:30 first spawn for the Scuttler only (owner: 1:35; Dragon and Herald
+      6:00, Baron 11:00, Elder 18:00, stored as the owner's readings); 7.3a's notes quote the old Smite burn
+      as 30-198 where 7.3 said 30-225. Monster HP/armour/MR per level (for clear-speed estimates) are in the 7.3 notes,
+      not yet in the data.
+    - **Needs the owner:** a custom-game session with the sheet (camp gold/XP/spawns, epic monster gold and timers,
+      kill/assist/first-blood and wave gold, and ticking the sourced values).
+    - **Phase 1, gold model in the engine:** pure, tested; takes the jungle values as inputs so it works before the
+      measurements land. Full clear GPM, stack income and waste, gank break-even (with follow-up discount and an
+      optional cost of failing), Scuttle and invade value, Herald plate value, Dragon buffs priced with the
+      gold-efficiency maths where they're stats (others marked "not priced"), wave vs camp after 12:00. Shows working.
+    - **Phase 2, site tools:** break-even gank calculator and jungle gold planner, state in the URL, unverified
+      numbers labelled.
+    - **Phase 3, lessons hub:** `content/lessons/jungle/<slug>.md` at `/learn/jungle/<slug>/` plus an index; each
+      lesson has the text, an optional YouTube embed with timestamps, a "one thing to remember" box, and links to the
+      tools and numbers it uses. Ten stubs (titles and outline only, behind a `draft` flag so they don't go live
+      unapproved): where a jungler's gold comes from; never waste a stack (the 60 second rule); is this gank worth
+      it; Scuttle; invading for gold; what a Dragon is worth; Herald and plates; camps after 12 minutes; Baron maths;
+      fastest and slowest clearers.
+    - **Later:** "what would you do?" decision drills (a screenshot from the owner's game, multiple choice, reveal
+      with reasoning, tagged to a lesson; also shorts), clear-speed estimates from the engine checked against
+      measured times, a jungle duel check and a "can I kill them?" card, item decision guides, a jungle patch brief
+      each patch, guides for the owner's top 5 junglers, annotated VOD reviews, the AI coach once ~10 lessons exist.
+      No live player data ever (no official Wild Rift API).
 8. **Later: light mode and other languages.** Both are likely wanted. Keep every colour a token in `globals.css` (no
    hard-coded colours in pages) so a light theme is a second token block, and keep UI strings easy to pull into
    per-language files (wildriftalpha does EN, TR, RU, ES, FR, PL). Champion and item names would need Riot's or
