@@ -17,7 +17,8 @@ const formatValue = (fact: JungleFact): string => {
 }
 
 const formatSource = (fact: JungleFact): string => fact.sources.map((source) =>
-  source.kind === 'patch-notes' ? `notes ${fact.since}` : source.kind === 'guide-site' ? `guide site, ${source.date}` : `measured ${source.date}`,
+  source.kind === 'patch-notes' ? `notes ${fact.since}` : source.kind === 'guide-site' ? `guide site, ${source.date}`
+    : source.kind === 'estimate' ? 'your estimate' : `measured ${source.date}`,
 ).join('; ') || '-'
 
 const cell = (text: string) => text.replaceAll('|', '\\|')
