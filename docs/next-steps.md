@@ -140,7 +140,8 @@ Steps once a name is chosen:
       date, quote); `jungleValue(patch, key)` resolves the live one. Values not in any source are `null`.
       `pnpm --filter @wr-calc/data jungle-sheet` prints the measurement sheet (`docs/test-sheets/jungle-7.3h.md`).
       Found while sourcing: stack gold went 45 (7.3) → 30 (7.3f), but 7.3f's notes say "40 → 30" and no notes record
-      45 → 40; the official notes give a 1:30 first spawn for the Scuttler only; 7.3a's notes quote the old Smite burn
+      45 → 40; the official notes give a 1:30 first spawn for the Scuttler only (owner: 1:35; Dragon and Herald
+      6:00, Baron 11:00, Elder 18:00, stored as the owner's readings); 7.3a's notes quote the old Smite burn
       as 30-198 where 7.3 said 30-225. Monster HP/armour/MR per level (for clear-speed estimates) are in the 7.3 notes,
       not yet in the data.
     - **Needs the owner:** a custom-game session with the sheet (camp gold/XP/spawns, epic monster gold and timers,

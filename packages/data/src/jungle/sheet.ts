@@ -38,7 +38,7 @@ export function renderJungleSheet(patch: string): string {
     'Also answer:',
     '',
     '- [ ] Does the stack bonus show as its own gold number when you clear a camp, or one total?',
-    '- [ ] Do all camps spawn at 1:30, or only the Scuttler?',
+    '- [ ] Do the other camps spawn with the Scuttler (1:35), or at their own times?',
     '- [ ] Does Smite\'s +20 gold per camp start only after the second upgrade (1400 damage)?',
     '- [ ] Stack gold: is it 30 now (the notes skip a 45 → 40 change)?',
     '',

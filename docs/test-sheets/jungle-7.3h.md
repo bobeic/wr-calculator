@@ -10,7 +10,7 @@ every other value is from the patch notes or a guide site and only needs a tick 
 Also answer:
 
 - [ ] Does the stack bonus show as its own gold number when you clear a camp, or one total?
-- [ ] Do all camps spawn at 1:30, or only the Scuttler?
+- [ ] Do the other camps spawn with the Scuttler (1:35), or at their own times?
 - [ ] Does Smite's +20 gold per camp start only after the second upgrade (1400 damage)?
 - [ ] Stack gold: is it 30 now (the notes skip a 45 → 40 change)?
 
@@ -20,7 +20,7 @@ Also answer:
 |---|---|---|---|---|
 | [ ] | Blue Sentinel: gold (whole camp, without the stack bonus)<br>_7.3 notes: "[Removed] Monster gold scaling", so one number should hold all game._ | **measure** | - | |
 | [ ] | Blue Sentinel: XP (whole camp) | **measure** | - | |
-| [ ] | Blue Sentinel: first spawn<br>_The official notes give 1:30 for the Scuttler only; no source found for the other camps._ | **measure** | - | |
+| [ ] | Blue Sentinel: first spawn<br>_No source gives the other camps' first spawn (the Scuttler's is 1:35)._ | **measure** | - | |
 | [ ] | Blue Sentinel: respawn after the camp is cleared | **measure** | - | |
 | [ ] | Red Brambleback: gold (whole camp, without the stack bonus) | **measure** | - | |
 | [ ] | Red Brambleback: XP (whole camp) | **measure** | - | |
@@ -44,29 +44,24 @@ Also answer:
 | [ ] | Murk Wolves: respawn after the camp is cleared | **measure** | - | |
 | [ ] | Rift Scuttler: gold (whole camp, without the stack bonus) | **measure** | - | |
 | [ ] | Rift Scuttler: XP (whole camp) | **measure** | - | |
-| [ ] | Rift Scuttler: first spawn | 1:30 | notes 7.3 | |
 | [ ] | Rift Scuttler: respawn after the camp is cleared | **measure** | - | |
 
 ## Epic monsters
 
 | ✓ | What | Listed | Source | Reading |
 |---|---|---|---|---|
-| [ ] | Elemental Dragon: first spawn<br>_"Around" 4:00: check the exact time._ | 4:00 | guide site, 2026-12-02 | |
 | [ ] | Elemental Dragon: respawn | **measure** | - | |
 | [ ] | Elemental Dragon: gold to the champion who kills it | **measure** | - | |
 | [ ] | Elemental Dragon: gold to each teammate | **measure** | - | |
 | [ ] | Elemental Dragon: XP to the killer | **measure** | - | |
-| [ ] | Elder Dragon: spawn after a team takes the Dragon Soul | **measure** | - | |
 | [ ] | Elder Dragon: respawn | **measure** | - | |
 | [ ] | Elder Dragon: gold to the champion who kills it | **measure** | - | |
 | [ ] | Elder Dragon: gold to each teammate | **measure** | - | |
 | [ ] | Elder Dragon: XP to the killer | **measure** | - | |
-| [ ] | Rift Herald: first spawn | 4:00 | guide site, 2026-12-02 | |
 | [ ] | Rift Herald: respawn | **measure** | - | |
 | [ ] | Rift Herald: gold to the champion who kills it | **measure** | - | |
 | [ ] | Rift Herald: gold to each teammate | **measure** | - | |
 | [ ] | Rift Herald: XP to the killer | **measure** | - | |
-| [ ] | Baron Nashor: first spawn | 10:00 | guide site, 2026-12-02 | |
 | [ ] | Baron Nashor: respawn | **measure** | - | |
 | [ ] | Baron Nashor: gold to the champion who kills it | **measure** | - | |
 | [ ] | Baron Nashor: gold to each teammate | **measure** | - | |

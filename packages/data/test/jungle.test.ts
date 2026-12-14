@@ -21,6 +21,8 @@ describe('jungle facts', () => {
     expect(jungleValue('7.3a', 'smite.burnMin')).toBe(22)
     expect(jungleValue('7.3h', 'smite.burnMin')).toBe(18)
     expect(jungleValue('7.3h', 'camp.blue.gold')).toBeNull()
+    expect(jungleValue('7.3h', 'camp.scuttle.firstSpawn')).toBe(95)
+    expect(jungleValue('7.3h', 'epic.baron.firstSpawn')).toBe(660)
     expect(() => jungleValue('7.3h', 'camp.nope.gold')).toThrow()
   })
 
@@ -34,7 +36,7 @@ describe('jungle measurement sheet', () => {
   const sheet = renderJungleSheet('7.3h')
 
   it('lists every live fact once, blanks marked to measure', () => {
-    const facts = [...jungleFacts('7.3h').values()]
+    const facts = [...jungleFacts('7.3h').values()].filter((fact) => !fact.verifiedInGame)
     for (const fact of facts) expect(sheet).toContain(fact.label.replaceAll('|', '\\|'))
     const rows = sheet.split('\n').filter((line) => line.startsWith('| [ ]'))
     expect(rows).toHaveLength(facts.length)
@@ -42,7 +44,8 @@ describe('jungle measurement sheet', () => {
   })
 
   it('formats times, ratios and the patch a value came from', () => {
-    expect(sheet).toMatch(/Rift Scuttler: first spawn \| 1:30 \| notes 7\.3 \|/)
+    expect(sheet).toMatch(/Outer plate gold starts to decay at \| 5:00 \| notes 7\.3 \|/)
+    expect(sheet).not.toContain('Rift Scuttler: first spawn')
     expect(sheet).toMatch(/Gold for spending a stack on a camp \(Conservation\).*\| 30 gold \| notes 7\.3f \|/)
     expect(sheet).toMatch(/\| 90% \| notes 7\.3 \|/)
   })

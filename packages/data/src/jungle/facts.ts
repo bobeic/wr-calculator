@@ -14,17 +14,16 @@ const n73 = (quote: string) => notes('7.3', '2026-09-21', quote)
 const n73a = (quote: string) => notes('7.3a', '2026-09-29', quote)
 const n73f = (quote: string) => notes('7.3f', '2026-11-11', quote)
 const n73h = (quote: string) => notes('7.3h', '2026-12-09', quote)
-const wildriftmeta = (quote: string): JungleSource => ({
-  kind: 'guide-site',
-  url: 'https://wildriftmeta.com/guides/wild-rift-objective-guide-2026-dragon-baron-rift-herald-priority-strategy/',
-  date: '2026-12-02',
-  quote: `${quote} (content: 7.3g)`,
-})
+
+// The owner's own in-game readings, given in chat.
+const owner = (quote: string): JungleSource => ({ kind: 'measured', date: '2026-12-14', quote: `Owner, in game on 7.3h: ${quote}` })
 
 type Unit = JungleFact['unit']
 const known = (key: string, since: string, label: string, value: number, unit: Unit, source: JungleSource,
   note?: string): JungleFact =>
   ({ key, since, label, value, unit, sources: [source], verifiedInGame: false, ...(note === undefined ? {} : { note }) })
+const fromOwner = (key: string, label: string, value: number, unit: Unit, quote: string, note?: string): JungleFact =>
+  ({ key, since: '7.3', label, value, unit, sources: [owner(quote)], verifiedInGame: true, ...(note === undefined ? {} : { note }) })
 const measure = (key: string, label: string, unit: Unit, note?: string): JungleFact =>
   ({ key, since: '7.3', label, value: null, unit, sources: [], verifiedInGame: false, ...(note === undefined ? {} : { note }) })
 
@@ -38,23 +37,21 @@ const campFacts: JungleFact[] = CAMPS.flatMap(([id, name]) => [
     '7.3 notes: "[Removed] Monster gold scaling", so one number should hold all game.'),
   measure(`camp.${id}.xp`, `${name}: XP (whole camp)`, 'xp'),
   id === 'scuttle'
-    ? known('camp.scuttle.firstSpawn', '7.3', 'Rift Scuttler: first spawn', 90, 'seconds',
-      n73('Rift Scuttler: … The first spawn has been moved to 1: 30.'))
+    ? fromOwner('camp.scuttle.firstSpawn', 'Rift Scuttler: first spawn', 95, 'seconds', 'Scuttle spawns at 1:35.',
+      'Riot\'s 7.3 notes say "The first spawn has been moved to 1: 30."')
     : measure(`camp.${id}.firstSpawn`, `${name}: first spawn`, 'seconds',
-      'The official notes give 1:30 for the Scuttler only; no source found for the other camps.'),
+      'No source gives the other camps\' first spawn (the Scuttler\'s is 1:35).'),
   measure(`camp.${id}.respawn`, `${name}: respawn after the camp is cleared`, 'seconds'),
 ])
 
 const EPICS = [['dragon', 'Elemental Dragon'], ['elder', 'Elder Dragon'], ['herald', 'Rift Herald'], ['baron', 'Baron Nashor']] as const
 
+const META_GUIDE = 'wildriftmeta.com\'s objective guide (2026-12-02, 7.3g) says Dragon and Herald "around the 4-minute mark" and Baron "unlocks at 10:00".'
 const firstSpawn: Record<(typeof EPICS)[number][0], JungleFact> = {
-  dragon: known('epic.dragon.firstSpawn', '7.3', 'Elemental Dragon: first spawn', 240, 'seconds',
-    wildriftmeta('First Dragon and Rift Herald appear around the 4-minute mark.'), '"Around" 4:00: check the exact time.'),
-  elder: measure('epic.elder.firstSpawn', 'Elder Dragon: spawn after a team takes the Dragon Soul', 'seconds'),
-  herald: known('epic.herald.firstSpawn', '7.3', 'Rift Herald: first spawn', 240, 'seconds',
-    wildriftmeta('First Dragon and Rift Herald appear around the 4-minute mark.'), '"Around" 4:00: check the exact time.'),
-  baron: known('epic.baron.firstSpawn', '7.3', 'Baron Nashor: first spawn', 600, 'seconds',
-    wildriftmeta('Baron Nashor unlocks at 10:00.')),
+  dragon: fromOwner('epic.dragon.firstSpawn', 'Elemental Dragon: first spawn', 360, 'seconds', 'Dragon spawns at 6:00.', META_GUIDE),
+  elder: fromOwner('epic.elder.firstSpawn', 'Elder Dragon: first spawn', 1080, 'seconds', 'Elder spawns at 18:00.'),
+  herald: fromOwner('epic.herald.firstSpawn', 'Rift Herald: first spawn', 360, 'seconds', 'Herald spawns at 6:00.', META_GUIDE),
+  baron: fromOwner('epic.baron.firstSpawn', 'Baron Nashor: first spawn', 660, 'seconds', 'First Baron spawns at 11:00.', META_GUIDE),
 }
 
 const epicFacts: JungleFact[] = [
