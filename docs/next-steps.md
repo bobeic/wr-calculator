@@ -170,6 +170,9 @@ Steps once a name is chosen:
       enemy has usually taken theirs too, and it's the big decision: path back bot side (Krugs, Red), gank top, or
       invade (a lesson, and a planner choice). 3 camps into mid usually follows a red-side start (Krugs, Red,
       Raptors).
+      Recalls: a play with `routine: true` stays in the pure-farm line (owner: people usually recall after the first
+      full clear); 30s for channel + walk back is an assumption until the owner gives one. `atEnd` says where you
+      are at the end (clearing, waiting, away) and when each camp is up, e.g. for the 6:00 objectives.
       Not yet: stacks (owner: later), XP (no values), Dragon buffs in gold, invade risk as a chance.
     - **Phase 2, site tools:** break-even gank calculator and jungle gold planner, state in the URL, unverified
       numbers labelled.

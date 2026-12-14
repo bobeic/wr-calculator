@@ -82,3 +82,21 @@ describe('compareWithFarming (first 6 minutes)', () => {
     expect(differences({ ...slow, plays: [FIRST_BLOOD] }).at(-1)).toBe(350)
   })
 })
+
+describe('recalls and the end state', () => {
+  const RECALL = { label: 'recall', afterClears: 7, seconds: 30, gold: 0, routine: true }
+
+  it('a routine recall stays in the pure-farm line, so only the gank is compared', () => {
+    const rows = compareWithFarming(N, { ...PLAN, plays: [RECALL] })
+    expect(rows.every((r) => r.difference === 0)).toBe(true)
+  })
+
+  it('says where you are at the end and when each camp is up', () => {
+    const run = simulateJungle(N, { ...PLAN, end: 115 })
+    expect(run.atEnd.doing).toBe('just took scuttle')
+    expect(run.atEnd.upAt.gromp).toBe(32.5 + 110)
+    expect(simulateJungle(N, { ...PLAN, end: 140 }).atEnd.doing).toBe('waiting for gromp')
+    expect(simulateJungle(N, { ...PLAN, end: 40 }).atEnd.doing).toBe('clearing blue')
+    expect(simulateJungle(N, { ...PLAN, end: 140, plays: [{ ...RECALL, seconds: 60 }] }).atEnd.doing).toBe('away: recall')
+  })
+})

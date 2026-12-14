@@ -12,6 +12,8 @@ export interface TimelinePlay {
   seconds: number
   /** Your expected gold from it (0 for a recall). */
   gold: number
+  /** Part of your routine (a recall): kept in the pure-farm line too, so it isn't counted as the play's cost. */
+  routine?: boolean
 }
 
 export interface JunglePlan {
@@ -38,6 +40,8 @@ export interface Timeline {
   waited: number
   /** Gold the enemy took from your camps. */
   enemyGold: number
+  /** Where you are at the end, and when each camp is (or was) up. */
+  atEnd: { doing: string, upAt: Record<CampId, number> }
   /** Total gold (camps and plays, no passive gold) at a game time. */
   goldAt: (seconds: number) => number
 }
@@ -66,6 +70,7 @@ export function simulateJungle(numbers: JungleNumbers, plan: JunglePlan): Timeli
   // Red, Krugs) that gives his second: Gromp, Wolves, Raptors, Blue, then Krugs and Red.
   // ponytail: ignores walking distance between camps (it's inside campSeconds) and assumes you know about invades.
   const nextCamp = () => plan.route.reduce((best, camp) => upAt.get(camp)! < upAt.get(best)! ? camp : best)
+  let doing = ''
   while (t < plan.end) {
     const play = plays[0]
     if (play !== undefined && play.afterClears <= clears) {
@@ -73,18 +78,21 @@ export function simulateJungle(numbers: JungleNumbers, plan: JunglePlan): Timeli
       t += play.seconds
       total += play.gold
       events.push({ at: t, label: play.label, gold: play.gold, total })
+      doing = t > plan.end ? `away: ${play.label}` : `back from: ${play.label}`
       continue
     }
     const arrive = t
     invadeUntil(arrive)
     const camp = nextCamp()
-    t = Math.max(t, upAt.get(camp)!)
-    waited += t - arrive
     const seconds = plan.campSeconds[camp]
     if (seconds === undefined) throw new Error(`no clear time for ${camp}`)
+    const start = Math.max(t, upAt.get(camp)!)
+    waited += Math.min(start, plan.end) - arrive
+    if (start >= plan.end) { doing = `waiting for ${camp}`; break }
     // ponytail: the gold lands, and the respawn starts, when you leave the camp; the kill is a few seconds earlier.
-    t += seconds
-    if (t > plan.end) break
+    t = start + seconds
+    if (t > plan.end) { doing = `clearing ${camp}`; break }
+    doing = `just took ${camp}`
     upAt.set(camp, t + numbers.camps[camp].respawn)
     total += numbers.camps[camp].gold
     clears += 1
@@ -96,14 +104,14 @@ export function simulateJungle(numbers: JungleNumbers, plan: JunglePlan): Timeli
   let running = 0
   for (const event of events) event.total = running += event.gold
   const goldAt = (seconds: number) => events.filter((event) => event.at <= seconds).at(-1)?.total ?? 0
-  return { events, waited, enemyGold, goldAt }
+  return { events, waited, enemyGold, goldAt, atEnd: { doing, upAt: Object.fromEntries(upAt) as Record<CampId, number> } }
 }
 
 export interface MinuteComparison { minute: number, farm: number, withPlays: number, difference: number }
 
-/** Gold by minute with the plan's plays and invades against undisturbed farming (no plays, no invades). */
+/** Gold by minute with the plan's plays and invades against undisturbed farming (routine recalls only, no invades). */
 export function compareWithFarming(numbers: JungleNumbers, plan: JunglePlan): MinuteComparison[] {
-  const farm = simulateJungle(numbers, { ...plan, plays: [], enemyClears: [] })
+  const farm = simulateJungle(numbers, { ...plan, plays: (plan.plays ?? []).filter((play) => play.routine), enemyClears: [] })
   const withPlays = simulateJungle(numbers, plan)
   const rows: MinuteComparison[] = []
   for (let minute = Math.ceil(plan.start / 60); minute * 60 <= plan.end; minute += 1) {
