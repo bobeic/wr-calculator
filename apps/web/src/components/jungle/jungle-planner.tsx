@@ -386,7 +386,7 @@ function NumbersPanel({ overrides, onChange }: { overrides: Overrides, onChange:
         </label>
         <label className="number-field">Dying costs (s)
           <input type="number" min={0} max={120} value={numbers.deathSeconds} onChange={(e) => setTop('deathSeconds', e.target.value)} />
-          <span>placeholder, not checked</span>
+          <span>{sourceOf('map.death.earlyTimer')}</span>
         </label>
       </div>
       {changed && (

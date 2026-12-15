@@ -81,6 +81,7 @@ Also answer:
 | [ ] | Assists with 2+ assisters: share of the kill gold, split between them | 50% | your estimate | |
 | [ ] | Recall: channel time | 0:06 | your estimate | |
 | [ ] | Recall: walk from base to your first camp | 0:15 | your estimate | |
+| [ ] | Death timer in the first 6 minutes<br>_Midpoint of the owner's 10-15s._ | 0:12 | your estimate | |
 | [ ] | Passive gold per second<br>_Note when it starts._ | 3 gold | your estimate | |
 | [ ] | First blood: total gold for the kill | 450 gold | your estimate | |
 | [ ] | One full wave at 2:00 (3 melee + 3 caster): gold | **measure** | - | |
