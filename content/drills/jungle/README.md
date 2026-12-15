@@ -5,25 +5,26 @@ the call, the reasoning, and what happened next. One file per drill, named by it
 `/drills/jungle/mid-pushed-at-1-30/`. The call and the reasoning are the owner's, from chat; nothing goes live until
 the owner approves it (`draft: false`).
 
-**Footage** is a YouTube video played in YouTube's own player (nothing is downloaded or re-hosted): pro games, other
-replays, or the owner's own. The video's owner can turn embedding off, so credit the channel. Own clips or screenshots
-could be hosted later.
+**Footage** is a short clip file played in the site's own player (no YouTube): it plays, freezes at `freeze` with
+the question over the frame, and after the answer plays to the end. Cut it to the moment: ~10-20 seconds before the
+decision and ~5-15 after, 720p **H.264 mp4** (plays in every browser), a few MB. Put it in
+`apps/web/public/drills/clips/`. Own games are safe to host; only host others' footage (pro games, other players'
+replays) with their permission, and credit it.
 
 ```
 # Mid is pushed at 1:30: what now?
 summary: One line for the list.
 order: 1
 draft: true
-video: <YouTube id, the part after watch?v=>
-start: 1:05      plays from here...
-freeze: 1:32     ...and stops here, before the decision
-reveal: 1:50     after the answer: plays from freeze to here (optional)
-credit: Channel name, game or event
+clip: mid-pushed.mp4          a file in apps/web/public/drills/clips/
+freeze: 0:12                  where the clip stops for the question
+poster: mid-pushed.jpg        (optional: the still shown before Play)
+credit: Who played it, which game
 lesson: gank-or-farm          (optional: a lesson slug, linked once it's live)
 try: /jungle/?side=red&...    (optional: the planner set up for this moment)
 
 ## Situation
-What the visitor should know that the video doesn't show: gold, cooldowns, what's up.
+What the visitor should know that the clip doesn't show: gold, cooldowns, what's up. Shown above the player.
 
 ## Options
 - [ ] Take Wolves: why not, in a sentence.
@@ -34,4 +35,4 @@ What the visitor should know that the video doesn't show: gold, cooldowns, what'
 The reasoning, in the owner's words (champion-guide formatting: paragraphs, `- ` bullets, `**bold**`).
 ```
 
-Exactly one option has `[x]`; the build stops if a drill has none or two, or if the times are out of order.
+Exactly one option has `[x]`; the build stops if a drill has none or two, no clip file name, or no freeze time.

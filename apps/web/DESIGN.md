@@ -197,9 +197,11 @@ are authored on a 24px grid with a 1.6 stroke.
 - **Lesson** (`/learn/jungle/<slug>/`, from `content/lessons/jungle/`): one reading column (68ch), a muted lede, a
   "Remember" box (accent-wash panel, gold heading), `h2` sections in muted text, and a chip linking to the planner.
   Drafts carry a dashed note and a "Draft" pill in the list.
-- **Drill** (`/drills/jungle/<slug>/`): the lesson column with a 16:9 YouTube embed (raised, rounded), then full-width
-  option buttons (raised, gold border on hover). After a pick: the call washed cyan, a wrong pick outlined red, the
-  rest dimmed, every option's reason under its label, then "Why" and chips to the planner and lesson.
+- **Drill** (`/drills/jungle/<slug>/`): our own 16:9 player (raised, rounded, no controls) with a gold pill "Play".
+  At the freeze the question pops up over the frame (bg scrim at 80% plus a 2px blur, 200ms rise; below the video
+  under 720px): option buttons in an auto-fit grid, gold border on hover. After a pick: the call washed cyan, a wrong
+  pick outlined red, the rest dimmed, then a gold "See what happened". At the end: "Why", a breakdown of every
+  option, chips to the planner and lesson.
 - **Jungle timeline** (`/jungle/`, the planner's lead): a raised panel with a 0:00-6:00 axis and two tracks, "Your plan"
   over "Pure farm" (dimmed). Camps are surface-2 blocks with short names (Grom, Blue, Wolf, Rapt, Red, Krug, Scut),
   ganks gold blocks with dark ink, recalls outlined in muted, waiting a thin hatched strip; an enemy invade is a 2px red

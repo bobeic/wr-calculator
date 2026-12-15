@@ -3,10 +3,8 @@ import { parseDrill } from '../src/lib/site/drills'
 
 const source = `# Mid is pushed: what now?
 summary: Three camps done.
-video: abc123
-start: 1:05
-freeze: 1:32
-reveal: 1:50
+clip: mid-pushed.mp4
+freeze: 0:12
 lesson: gank-or-farm
 
 ## Situation
@@ -21,9 +19,9 @@ Because **Flash**.
 `
 
 describe('drills', () => {
-  it('reads the video times, the options with the one answer, and the sections', () => {
+  it('reads the clip and freeze time, the options with the one answer, and the sections', () => {
     const drill = parseDrill('mid', source)
-    expect(drill.video).toEqual({ id: 'abc123', start: 65, freeze: 92, reveal: 110 })
+    expect(drill.clip).toEqual({ src: '/drills/clips/mid-pushed.mp4', freeze: 12 })
     expect(drill.options).toEqual([
       { correct: false, label: 'Take Wolves', why: 'the camp waits for you.' },
       { correct: true, label: 'Gank mid', why: 'their Flash is down.' },
@@ -33,8 +31,9 @@ describe('drills', () => {
     expect(drill.why?.blocks).toHaveLength(1)
   })
 
-  it('refuses a drill without exactly one answer, or with times out of order', () => {
+  it('refuses a drill without exactly one answer, a clip file, or a freeze time', () => {
     expect(() => parseDrill('x', source.replace('[x]', '[ ]'))).toThrow(/exactly one/)
-    expect(() => parseDrill('x', source.replace('freeze: 1:32', 'freeze: 0:30'))).toThrow(/start < freeze/)
+    expect(() => parseDrill('x', source.replace('clip: mid-pushed.mp4', 'clip: https://youtu.be/x'))).toThrow(/clip/)
+    expect(() => parseDrill('x', source.replace('freeze: 0:12\n', ''))).toThrow(/freeze/)
   })
 })

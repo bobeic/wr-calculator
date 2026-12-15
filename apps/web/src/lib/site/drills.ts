@@ -10,8 +10,8 @@ export interface Drill {
   summary: string
   order: number
   draft: boolean
-  /** YouTube video id, played from `start` to `freeze`, then after the answer from `freeze` to `reveal`. */
-  video?: { id: string, start: number, freeze: number, reveal?: number }
+  /** A short clip in apps/web/public/drills/ (served at /drills/clips/...), paused at `freeze` (seconds) for the question. */
+  clip: { src: string, freeze: number, poster?: string }
   credit?: string
   lesson?: string
   tryHref?: string
@@ -22,6 +22,8 @@ export interface Drill {
 
 const DIR = join(process.cwd(), '..', '..', 'content', 'drills', 'jungle')
 const SHOW_DRAFTS = process.env.NODE_ENV !== 'production'
+/** Files in public/ don't get the base path from Next; links to them add it (as in art.ts). */
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? ''
 
 /** "1:32" or "92" to seconds. */
 const seconds = (raw: string) => raw.split(':').reduce((sum, part) => sum * 60 + Number(part), 0)
@@ -34,17 +36,16 @@ export function parseDrill(slug: string, source: string): Drill {
   const optionsText = /^## Options\s*$([\s\S]*?)(?=^## |(?![\s\S]))/m.exec(source)?.[1] ?? ''
   const options = [...optionsText.matchAll(/^- \[( |x)\] ([^:\n]+):?\s*(.*)$/gm)]
     .map((m) => ({ correct: m[1] === 'x', label: m[2].trim(), why: m[3].trim() }))
-  const id = field('video')
+  const clip = field('clip')
+  if (clip === undefined || !/^[a-z0-9-]+\.(mp4|webm)$/.test(clip)) throw new Error(`drill ${slug}: needs clip: <name>.mp4 (a file in apps/web/public/drills/clips/)`)
+  const poster = field('poster')
   const drill: Drill = {
     slug,
     title: /^# (.+)$/m.exec(head)?.[1].trim() ?? slug,
     summary: field('summary') ?? '',
     order: Number(field('order') ?? 99),
     draft: field('draft') !== 'false',
-    video: id === undefined ? undefined : {
-      id, start: seconds(field('start') ?? '0'), freeze: seconds(field('freeze') ?? '0'),
-      reveal: field('reveal') === undefined ? undefined : seconds(field('reveal')!),
-    },
+    clip: { src: `${BASE}/drills/clips/${clip}`, freeze: seconds(field('freeze') ?? '0'), ...(poster ? { poster: `${BASE}/drills/clips/${poster}` } : {}) },
     credit: field('credit'),
     lesson: field('lesson'),
     tryHref: field('try'),
@@ -54,7 +55,7 @@ export function parseDrill(slug: string, source: string): Drill {
   }
   // Author mistakes stop the build rather than ship a broken drill.
   if (options.length < 2 || options.filter((o) => o.correct).length !== 1) throw new Error(`drill ${slug}: needs 2+ options and exactly one [x]`)
-  if (drill.video && !(drill.video.start < drill.video.freeze && (drill.video.reveal ?? Infinity) > drill.video.freeze)) throw new Error(`drill ${slug}: needs start < freeze < reveal`)
+  if (!(drill.clip.freeze > 0)) throw new Error(`drill ${slug}: needs freeze: m:ss, after the clip starts`)
   return drill
 }
 
