@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { CURRENT_PATCH, PATCH_IDS, getPatchDataset } from '@wr-calc/data'
 import { SITE_URL } from '../lib/site/brand'
 import { championHref, itemHref, patchHref } from '../lib/site/format'
+import { lessonHref, loadLessons } from '../lib/site/lessons'
 
 export const dynamic = 'force-static'
 
@@ -14,5 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...dataset.items.map((item) => itemHref(item.id)),
     ...PATCH_IDS.map(patchHref),
   ]
+  const lessons = loadLessons() // published ones only in the build
+  if (lessons.length > 0) paths.push('/learn/jungle/', ...lessons.map((lesson) => lessonHref(lesson.slug)))
   return paths.map((path) => ({ url: SITE_URL + path }))
 }

@@ -194,6 +194,9 @@ are authored on a 24px grid with a 1.6 stroke.
 - **Ability row**: 56px icon with a gold key badge (Q/W/E/R/Passive), name, paragraphs; rows separated by hairlines in
   one panel.
 - **Table** (`StatTable`): raised panel, hairline rows, right-aligned numbers.
+- **Lesson** (`/learn/jungle/<slug>/`, from `content/lessons/jungle/`): one reading column (68ch), a muted lede, a
+  "Remember" box (accent-wash panel, gold heading), `h2` sections in muted text, and a chip linking to the planner.
+  Drafts carry a dashed note and a "Draft" pill in the list.
 - **Jungle timeline** (`/jungle/`, the planner's lead): a raised panel with a 0:00-6:00 axis and two tracks, "Your plan"
   over "Pure farm" (dimmed). Camps are surface-2 blocks with short names (Grom, Blue, Wolf, Rapt, Red, Krug, Scut),
   ganks gold blocks with dark ink, recalls outlined in muted, waiting a thin hatched strip; an enemy invade is a 2px red

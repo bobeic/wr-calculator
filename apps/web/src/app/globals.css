@@ -624,3 +624,20 @@ details > summary { cursor: pointer; color: var(--accent); }
   .jungle-totals dd { font-size: 1.6rem; }
   .jungle-steps ol { columns: 1; }
 }
+
+/* Jungle lessons: one reading column. */
+.lessons, .lesson { max-width: 68ch; }
+.lesson-back { margin: 0 0 8px; font-size: 0.9rem; }
+.lesson-lede { font-size: 1.1rem; color: var(--muted); margin: 8px 0 20px; }
+.lesson-draft { padding: 8px 12px; border: 1px dashed var(--line-strong); border-radius: var(--radius); color: var(--muted); font-size: 0.9rem; }
+.lesson-remember { margin: 24px 0; padding: 16px 20px; border: 1px solid var(--line-strong); border-radius: calc(var(--radius) + 4px); background: var(--accent-wash); }
+.lesson-remember h2 { margin: 0 0 6px; font-size: 1rem; color: var(--accent); }
+.lesson-remember p:last-child { margin-bottom: 0; }
+.lesson-section { margin-top: 28px; }
+.lesson-section p, .lesson-section li { color: var(--muted); line-height: 1.65; }
+.lesson-section strong { color: var(--text); }
+.lesson-try { margin-top: 32px; }
+.lessons-list { padding-left: 1.4em; display: grid; gap: 16px; }
+.lessons-list a { font-weight: 700; font-size: 1.1rem; }
+.lessons-list p { margin: 4px 0 0; color: var(--muted); }
+.lesson-draft-tag { margin-left: 10px; font-size: 0.75rem; color: var(--faint); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; }
