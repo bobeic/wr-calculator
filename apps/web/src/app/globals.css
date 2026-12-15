@@ -581,6 +581,11 @@ details > summary { cursor: pointer; color: var(--accent); }
 .jungle-play-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
 .jungle-play-fields { display: flex; flex-wrap: wrap; gap: 10px 16px; }
 .jungle-play-fields .number-field { gap: 4px; }
+.jungle-chances { margin-top: 10px; }
+.jungle-chances input { width: 5.5em; }
+.jungle-chances .number-field span { font-size: 0.8rem; color: var(--faint); font-variant-numeric: tabular-nums; }
+.jungle-chances p.number-field { margin: 0; }
+.jungle-chances output { min-height: 40px; display: flex; align-items: center; color: var(--text); font-variant-numeric: tabular-nums; }
 .jungle-verdict { margin: 12px 0 0; color: var(--muted); }
 .jungle-verdict strong { color: var(--text); font-variant-numeric: tabular-nums; }
 .jungle-verdict strong.up { color: var(--good); }
