@@ -2,7 +2,7 @@ import Link from 'next/link'
 import type { Guide, Inline } from '../../lib/site/guides'
 import { championHref } from '../../lib/site/format'
 
-function Text({ text }: { text: Inline }) {
+export function Text({ text }: { text: Inline }) {
   return <>{text.map((part, index) => (part.bold ? <strong key={index}>{part.text}</strong> : part.text))}</>
 }
 

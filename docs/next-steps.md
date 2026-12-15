@@ -180,9 +180,10 @@ Steps once a name is chosen:
       invades. Lead view: a 0:00-6:00 timeline, plan over pure farm; then totals at 6:00, where you are and which
       camps are up, gold by minute, a step-by-step list, and a collapsed "Numbers" panel (defaults with their
       source, editable). State in the URL (`apps/web/src/lib/jungle-plan.ts`).
-    - **Phase 3, lessons hub:** `content/lessons/jungle/<slug>.md` at `/learn/jungle/<slug>/` plus an index; each
-      lesson has the text, an optional YouTube embed with timestamps, a "one thing to remember" box, and links to the
-      tools and numbers it uses. Ten stubs (titles and outline only, behind a `draft` flag so they don't go live
+    - **Phase 3, lessons hub: done (2026-12-15).** `content/lessons/jungle/<slug>.md` (format in its README) at
+      `/learn/jungle/<slug>/` plus an index; a lesson has a summary, a `## Remember` box, sections, and an optional
+      planner link (`try:`). Drafts show in `next dev` only. Not in the nav or sitemap until a lesson is approved;
+      add "Lessons" to the nav then. YouTube embeds skipped until there's a video. Ten stubs (titles and outline only, behind a `draft` flag so they don't go live
       unapproved): where a jungler's gold comes from; never waste a stack (the 60 second rule); is this gank worth
       it; Scuttle; invading for gold; what a Dragon is worth; Herald and plates; camps after 12 minutes; Baron maths;
       fastest and slowest clearers.
