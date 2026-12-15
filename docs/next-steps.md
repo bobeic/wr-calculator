@@ -187,8 +187,13 @@ Steps once a name is chosen:
       unapproved): where a jungler's gold comes from; never waste a stack (the 60 second rule); is this gank worth
       it; Scuttle; invading for gold; what a Dragon is worth; Herald and plates; camps after 12 minutes; Baron maths;
       fastest and slowest clearers.
-    - **Later:** "what would you do?" decision drills (a screenshot from the owner's game, multiple choice, reveal
-      with reasoning, tagged to a lesson; also shorts), clear-speed estimates from the engine checked against
+    - **Phase 4, decision drills: format done (2026-12-15).** Like MOBA Trainer's LoL daily puzzle: a YouTube video
+      (YouTube's own player, nothing re-hosted; pro games, other replays or the owner's own, credited) plays up to the
+      decision and stops; the visitor picks an option; then every option's reason, the call, "Why", and the video
+      plays on to show what happened, with links to the lesson and the planner. `content/drills/jungle/<slug>.md`
+      (format in its README) at `/drills/jungle/<slug>/`; drafts dev-only; the owner gives the call and reasoning in
+      chat. No drills yet: the owner picks the moments. Not in the nav until the first is approved.
+    - **Later:** shorts from the drills, clear-speed estimates from the engine checked against
       measured times, a jungle duel check and a "can I kill them?" card, item decision guides, a jungle patch brief
       each patch, guides for the owner's top 5 junglers, annotated VOD reviews, the AI coach once ~10 lessons exist.
       No live player data ever (no official Wild Rift API).
