@@ -84,8 +84,7 @@ export const DEFAULT_NUMBERS: PlannerNumbers = {
   assistShare: BASE.numbers.assistSoloShare,
   firstBloodGold: value('map.firstBlood.gold'),
   recallSeconds: value('map.recall.channel') + value('map.recall.walkToJungle'),
-  // ponytail: placeholder, not in the jungle data yet: ~15s early death timer + the 15s walk. Owner to check.
-  deathSeconds: 30,
+  deathSeconds: value('map.death.earlyTimer') + value('map.recall.walkToJungle'),
 }
 const FIRST_SPAWN = Object.fromEntries(CAMP_IDS.map((camp) => [camp, value(`camp.${camp}.firstSpawn`)])) as Record<CampId, number>
 
