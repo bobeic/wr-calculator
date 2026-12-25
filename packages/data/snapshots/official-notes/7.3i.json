@@ -1,0 +1,204 @@
+{
+  "entries": [
+    {
+      "excluded": false,
+      "heading": "FIZZ",
+      "lines": [
+        {
+          "after": "85%",
+          "before": "100%",
+          "group": "Seastone Trident",
+          "text": "Damage to Monsters: 100% → 85%"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "EZREAL",
+      "lines": [
+        {
+          "after": "25/55/85/115 + 125% Attack Damage + 40% Ability Power",
+          "before": "25/55/85/115 + 135% Attack Damage + 30% Ability Power",
+          "group": "Mystic Shot",
+          "text": "Damage: 25/55/85/115 + 135% Attack Damage + 30% Ability Power → 25/55/85/115 + 125% Attack Damage + 40% Ability Power"
+        },
+        {
+          "after": "7s",
+          "before": "10s",
+          "group": "Essence Flux",
+          "text": "Cooldown: 10s → 7s"
+        },
+        {
+          "after": "80/155/230/305 + 85% bonus Attack Damage + 90% Ability Power",
+          "before": "80/155/230/305 + 60% bonus Attack Damage + 75%/80%/85%/90% Ability Power",
+          "group": "Essence Flux",
+          "text": "Damage: 80/155/230/305 + 60% bonus Attack Damage + 75%/80%/85%/90% Ability Power → 80/155/230/305 + 85% bonus Attack Damage + 90% Ability Power"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "KAYLE",
+      "lines": [
+        {
+          "after": "550",
+          "before": "525",
+          "group": "Divine Ascent",
+          "text": "Attack Range from level 5 onward: 525 → 550"
+        },
+        {
+          "after": "600",
+          "before": "575",
+          "group": "Divine Ascent",
+          "text": "Attack Range from level 13 onward: 575 → 600"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "MILIO",
+      "lines": [
+        {
+          "after": "40% Ability Power",
+          "before": "30% Ability Power",
+          "group": "Warm Hugs",
+          "text": "Shield Ability Power ratio: 30% Ability Power → 40% Ability Power"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "ZIGGS",
+      "lines": [
+        {
+          "after": "5",
+          "before": "4",
+          "group": "Base Stats",
+          "text": "Armor per Level: 4 → 5"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "SERAPHINE",
+      "lines": [
+        {
+          "after": "9/8/7/6s",
+          "before": "11/9/7/5s",
+          "group": "High Note",
+          "text": "Cooldown: 11/9/7/5s → 9/8/7/6s"
+        },
+        {
+          "after": "60/85/110/135 + 45% Ability Power",
+          "before": "60/75/90/105 + 45% Ability Power",
+          "group": "High Note",
+          "text": "Damage: 60/75/90/105 + 45% Ability Power → 60/85/110/135 + 45% Ability Power"
+        },
+        {
+          "after": "1.2s",
+          "before": "1s",
+          "group": "Beat Drop",
+          "text": "Slow Duration: 1s → 1.2s"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "ALISTAR",
+      "lines": [
+        {
+          "after": "3.45",
+          "before": "3.4",
+          "group": "Base Stats",
+          "text": "Movement Speed: 3.4 → 3.45"
+        },
+        {
+          "after": "30–226 (based on level)",
+          "before": "27–160 (based on level)",
+          "group": "Triumphant Roar",
+          "text": "Self-healing: 27–160 (based on level) → 30–226 (based on level)"
+        },
+        {
+          "after": "45–339 (based on level)",
+          "before": "54–320 (based on level)",
+          "group": "Triumphant Roar",
+          "text": "Healing for allies: 54–320 (based on level) → 45–339 (based on level)"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "DIANA",
+      "lines": [
+        {
+          "after": "50/80/110/140",
+          "before": "50/70/90/110",
+          "group": "Pale Cascade",
+          "text": "Base Shield: 50/70/90/110 → 50/80/110/140"
+        }
+      ],
+      "section": "",
+      "source": "champion-blade"
+    },
+    {
+      "excluded": false,
+      "heading": "Stormsurge",
+      "lines": [
+        {
+          "after": "2900",
+          "before": "2800",
+          "group": null,
+          "text": "Price: 2800 → 2900"
+        }
+      ],
+      "section": "Items",
+      "source": "rich-text"
+    },
+    {
+      "excluded": false,
+      "heading": "Radiant Virtue",
+      "lines": [
+        {
+          "after": "2% Max Health",
+          "before": "2.5% Max Health",
+          "group": null,
+          "text": "Healing per Second: 2.5% Max Health → 2% Max Health"
+        }
+      ],
+      "section": "Items",
+      "source": "rich-text"
+    },
+    {
+      "excluded": false,
+      "heading": "Knight's Vow",
+      "lines": [
+        {
+          "after": "10%",
+          "before": "12%",
+          "group": null,
+          "text": "Damage Redirected: 12% → 10%"
+        }
+      ],
+      "section": "Items",
+      "source": "rich-text"
+    }
+  ],
+  "patch": "7.3i",
+  "published": "2026-12-23T10:00:00.000Z",
+  "title": "Wild Rift Patch Notes 7.3i",
+  "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3i/"
+}
