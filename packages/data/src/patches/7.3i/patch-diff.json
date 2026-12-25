@@ -1,0 +1,1181 @@
+{
+  "added": [],
+  "autoApplied": [
+    {
+      "changes": [
+        {
+          "after": "Lv2 38, Lv3 42, Lv4 46, Lv5 50, Lv6 55, Lv7 60, Lv8 65, Lv9 70, Lv10 75, Lv11 80, Lv12 86, Lv13 92, Lv14 98, Lv15 104",
+          "before": "Lv2 37, Lv3 41, Lv4 44, Lv5 47, Lv6 51, Lv7 55, Lv8 59, Lv9 63, Lv10 67, Lv11 71, Lv12 76, Lv13 81, Lv14 85, Lv15 90",
+          "field": "stats.armor"
+        }
+      ],
+      "goldens": [],
+      "id": "ziggs",
+      "kind": "champion",
+      "name": "Ziggs"
+    },
+    {
+      "changes": [
+        {
+          "after": "2900",
+          "before": "2800",
+          "field": "price"
+        }
+      ],
+      "goldens": [],
+      "id": "stormsurge",
+      "kind": "item",
+      "name": "Stormsurge"
+    }
+  ],
+  "carriedStale": [
+    {
+      "id": "ekko",
+      "kind": "champion",
+      "name": "Ekko",
+      "since": "7.3h"
+    },
+    {
+      "id": "garen",
+      "kind": "champion",
+      "name": "Garen",
+      "since": "7.3h"
+    },
+    {
+      "id": "hwei",
+      "kind": "champion",
+      "name": "Hwei",
+      "since": "7.3h"
+    },
+    {
+      "id": "irelia",
+      "kind": "champion",
+      "name": "Irelia",
+      "since": "7.3h"
+    },
+    {
+      "id": "jhin",
+      "kind": "champion",
+      "name": "Jhin",
+      "since": "7.3h"
+    },
+    {
+      "id": "kalista",
+      "kind": "champion",
+      "name": "Kalista",
+      "since": "7.3h"
+    },
+    {
+      "id": "kassadin",
+      "kind": "champion",
+      "name": "Kassadin",
+      "since": "7.3h"
+    },
+    {
+      "id": "lucian",
+      "kind": "champion",
+      "name": "Lucian",
+      "since": "7.3h"
+    },
+    {
+      "id": "lulu",
+      "kind": "champion",
+      "name": "Lulu",
+      "since": "7.3h"
+    },
+    {
+      "id": "malphite",
+      "kind": "champion",
+      "name": "Malphite",
+      "since": "7.3h"
+    },
+    {
+      "id": "miss-fortune",
+      "kind": "champion",
+      "name": "Miss Fortune",
+      "since": "7.3h"
+    },
+    {
+      "id": "nasus",
+      "kind": "champion",
+      "name": "Nasus",
+      "since": "7.3h"
+    },
+    {
+      "id": "nocturne",
+      "kind": "champion",
+      "name": "Nocturne",
+      "since": "7.3h"
+    },
+    {
+      "id": "rumble",
+      "kind": "champion",
+      "name": "Rumble",
+      "since": "7.3h"
+    },
+    {
+      "id": "samira",
+      "kind": "champion",
+      "name": "Samira",
+      "since": "7.3h"
+    },
+    {
+      "id": "senna",
+      "kind": "champion",
+      "name": "Senna",
+      "since": "7.3h"
+    },
+    {
+      "id": "shen",
+      "kind": "champion",
+      "name": "Shen",
+      "since": "7.3h"
+    },
+    {
+      "id": "shyvana",
+      "kind": "champion",
+      "name": "Shyvana",
+      "since": "7.3h"
+    },
+    {
+      "id": "tristana",
+      "kind": "champion",
+      "name": "Tristana",
+      "since": "7.3h"
+    },
+    {
+      "id": "tryndamere",
+      "kind": "champion",
+      "name": "Tryndamere",
+      "since": "7.3h"
+    },
+    {
+      "id": "vayne",
+      "kind": "champion",
+      "name": "Vayne",
+      "since": "7.3h"
+    },
+    {
+      "id": "viktor",
+      "kind": "champion",
+      "name": "Viktor",
+      "since": "7.3h"
+    },
+    {
+      "id": "vladimir",
+      "kind": "champion",
+      "name": "Vladimir",
+      "since": "7.3h"
+    },
+    {
+      "id": "volibear",
+      "kind": "champion",
+      "name": "Volibear",
+      "since": "7.3h"
+    },
+    {
+      "id": "yasuo",
+      "kind": "champion",
+      "name": "Yasuo",
+      "since": "7.3h"
+    },
+    {
+      "id": "yunara",
+      "kind": "champion",
+      "name": "Yunara",
+      "since": "7.3h"
+    },
+    {
+      "id": "ardent-censer",
+      "kind": "item",
+      "name": "Ardent Censer",
+      "since": "7.3h"
+    },
+    {
+      "id": "fiendhunter-bolts",
+      "kind": "item",
+      "name": "Fiendhunter Bolts",
+      "since": "7.3h"
+    },
+    {
+      "id": "ludens-echo",
+      "kind": "item",
+      "name": "Luden's Echo",
+      "since": "7.3h"
+    },
+    {
+      "id": "rod-of-ages",
+      "kind": "item",
+      "name": "Rod of Ages",
+      "since": "7.3h"
+    },
+    {
+      "id": "statikk-shiv",
+      "kind": "item",
+      "name": "Statikk Shiv",
+      "since": "7.3h"
+    },
+    {
+      "id": "stormrazor",
+      "kind": "item",
+      "name": "Stormrazor",
+      "since": "7.3h"
+    }
+  ],
+  "championSync": [],
+  "champions": [
+    {
+      "changes": [
+        {
+          "after": "Lv1 345, Lv2 345, Lv3 345, Lv4 345, Lv5 345, Lv6 345, Lv7 345, Lv8 345, Lv9 345, Lv10 345, Lv11 345, Lv12 345, Lv13 345, Lv14 345, Lv15 345",
+          "before": "Lv1 340, Lv2 340, Lv3 340, Lv4 340, Lv5 340, Lv6 340, Lv7 340, Lv8 340, Lv9 340, Lv10 340, Lv11 340, Lv12 340, Lv13 340, Lv14 340, Lv15 340",
+          "field": "stats.moveSpeed"
+        },
+        {
+          "after": "When Alistar takes damage, he heals himself for 30 (based on level) and nearby allied champions for 45 (based on level).\nKnocking up or stunning champions with Alistar's abilities reduces the cooldown by 10 seconds.",
+          "before": "When Alistar takes damage, he heals himself for 27 (based on level) and nearby allied champions for 54 (based on level).\nKnocking up or stunning champions with Alistar's abilities reduces the cooldown by 10 seconds.",
+          "field": "passive.description",
+          "numbers": [
+            {
+              "after": "30",
+              "before": "27"
+            },
+            {
+              "after": "45",
+              "before": "54"
+            }
+          ],
+          "wordDiff": "When Alistar takes damage, he heals himself for ~~27~~**30** (based on level) and nearby allied champions for ~~54~~**45** (based on level).\nKnocking up or stunning champions with Alistar's abilities reduces the cooldown by 10 seconds."
+        }
+      ],
+      "goldens": [],
+      "id": "alistar",
+      "kind": "champion",
+      "name": "Alistar"
+    },
+    {
+      "changes": [
+        {
+          "after": "50/80/110/140",
+          "before": "50/70/90/110",
+          "field": "w.scaling.护盾"
+        }
+      ],
+      "goldens": [],
+      "id": "diana",
+      "kind": "champion",
+      "name": "Diana"
+    },
+    {
+      "changes": [
+        {
+          "after": "Fires a bolt, dealing 25 (+125% AD +40% AP) physical damage to the first enemy hit.\nHitting a target reduces Ezreal's ability cooldowns by 1.5 seconds.\nApplies on-hit effects.",
+          "before": "Fires a bolt, dealing 25 (+135% AD +30% AP) physical damage to the first enemy hit.\nHitting a target reduces Ezreal's ability cooldowns by 1.5 seconds.\nApplies on-hit effects.",
+          "field": "q.description",
+          "numbers": [
+            {
+              "after": "125%",
+              "before": "135%"
+            },
+            {
+              "after": "40%",
+              "before": "30%"
+            }
+          ],
+          "wordDiff": "Fires a bolt, dealing 25 (+~~135%~~**125%** AD +~~30%~~**40%** AP) physical damage to the first enemy hit.\nHitting a target reduces Ezreal's ability cooldowns by 1.5 seconds.\nApplies on-hit effects."
+        },
+        {
+          "after": "Fires an orb that sticks to a champion, epic monster or structure for 4 seconds.\nHitting the target with an attack or ability detonates the orb, dealing 80 (+85% bonus AD +90% AP) magic damage and refunding 60 Mana.",
+          "before": "Fires an orb that sticks to a champion, epic monster or structure for 4 seconds.\nHitting the target with an attack or ability detonates the orb, dealing 80 (+60% bonus AD +75% AP) magic damage and refunding 60 Mana.",
+          "field": "w.description",
+          "numbers": [
+            {
+              "after": "85%",
+              "before": "60%"
+            },
+            {
+              "after": "90%",
+              "before": "75%"
+            }
+          ],
+          "wordDiff": "Fires an orb that sticks to a champion, epic monster or structure for 4 seconds.\nHitting the target with an attack or ability detonates the orb, dealing 80 (+~~60%~~**85%** bonus AD +~~75%~~**90%** AP) magic damage and refunding 60 Mana."
+        },
+        {
+          "after": "7/7/7/7",
+          "before": "10/10/10/10",
+          "field": "w.scaling.cd"
+        },
+        {
+          "after": "90%/90%/90%/90%",
+          "before": "75%/80%/85%/90%",
+          "field": "w.scaling.额外法强系数"
+        }
+      ],
+      "goldens": [],
+      "id": "ezreal",
+      "kind": "champion",
+      "name": "Ezreal"
+    },
+    {
+      "changes": [
+        {
+          "after": "Attacks deal an additional 24 (based on level) (+45% AP) magic damage over 3 seconds.\nDeals 85% damage to monsters.",
+          "before": "Attacks deal an additional 24 (based on level) (+45% AP) magic damage over 3 seconds.\nDeals 100% damage to monsters.",
+          "field": "passive.description",
+          "numbers": [
+            {
+              "after": "85%",
+              "before": "100%"
+            }
+          ],
+          "wordDiff": "Attacks deal an additional 24 (based on level) (+45% AP) magic damage over 3 seconds.\nDeals ~~100%~~**85%** damage to monsters."
+        }
+      ],
+      "goldens": [],
+      "id": "fizz",
+      "kind": "champion",
+      "name": "Fizz"
+    },
+    {
+      "changes": [
+        {
+          "after": "Kayle ascends as she gains levels.\nLevel 1: Attacks grant 4% (+1% AP) Attack Speed for 5 seconds, stacking up to 5 times. Gains 8% Movement Speed at max stacks.\nLevel 5: Attack range is increased to 550 units.\nLevel 9: Attacks fire waves of flame at max stacks, dealing the passive damage of Starfire Spellblade.\nLevel 13: Attack range is increased to 600. The bonus from reaching max stacks becomes permanent.",
+          "before": "Kayle ascends as she gains levels.\nLevel 1: Attacks grant 4% (+1% AP) Attack Speed for 5 seconds, stacking up to 5 times. Gains 8% Movement Speed at max stacks.\nLevel 5: Attack range is increased to 525 units.\nLevel 9: Attacks fire waves of flame at max stacks, dealing the passive damage of Starfire Spellblade.\nLevel 13: Attack range is increased to 575. The bonus from reaching max stacks becomes permanent.",
+          "field": "passive.description",
+          "numbers": [
+            {
+              "after": "550",
+              "before": "525"
+            },
+            {
+              "after": "600",
+              "before": "575"
+            }
+          ],
+          "wordDiff": "Kayle ascends as she gains levels.\nLevel 1: Attacks grant 4% (+1% AP) Attack Speed for 5 seconds, stacking up to 5 times. Gains 8% Movement Speed at max stacks.\nLevel 5: Attack range is increased to ~~525~~**550** units.\nLevel 9: Attacks fire waves of flame at max stacks, dealing the passive damage of Starfire Spellblade.\nLevel 13: Attack range is increased to ~~575~~**600**. The bonus from reaching max stacks becomes permanent."
+        }
+      ],
+      "goldens": [],
+      "id": "kayle",
+      "kind": "champion",
+      "name": "Kayle"
+    },
+    {
+      "changes": [
+        {
+          "after": "Wraps himself or an allied champion in protective flames, absorbing 60 (+40% AP) damage and granting 10% bonus Movement Speed for 2.5 seconds. The shield and bonus Movement Speed are stackable.\nGains a charge every 16 seconds, storing up to 2 charges.",
+          "before": "Wraps himself or an allied champion in protective flames, absorbing 60 (+30% AP) damage and granting 10% bonus Movement Speed for 2.5 seconds. The shield and bonus Movement Speed are stackable.\nGains a charge every 16 seconds, storing up to 2 charges.",
+          "field": "e.description",
+          "numbers": [
+            {
+              "after": "40%",
+              "before": "30%"
+            }
+          ],
+          "wordDiff": "Wraps himself or an allied champion in protective flames, absorbing 60 (+~~30%~~**40%** AP) damage and granting 10% bonus Movement Speed for 2.5 seconds. The shield and bonus Movement Speed are stackable.\nGains a charge every 16 seconds, storing up to 2 charges."
+        }
+      ],
+      "goldens": [],
+      "id": "milio",
+      "kind": "champion",
+      "name": "Milio"
+    },
+    {
+      "changes": [
+        {
+          "after": "9/8/7/6",
+          "before": "11/9/7/5",
+          "field": "q.scaling.cd"
+        },
+        {
+          "after": "60/85/110/135",
+          "before": "60/75/90/105",
+          "field": "q.scaling.基础伤害"
+        },
+        {
+          "after": "Deals 60 (+40% AP) magic damage to enemies and slows them by 99% for 1.2 seconds.\nIf the enemy is already slowed, they are rooted instead. If they are rooted, they are stunned.",
+          "before": "Deals 60 (+40% AP) magic damage to enemies and slows them by 99% for 1 second.\nIf the enemy is already slowed, they are rooted instead. If they are rooted, they are stunned.",
+          "field": "e.description",
+          "numbers": [
+            {
+              "after": "1.2",
+              "before": "1"
+            }
+          ],
+          "wordDiff": "Deals 60 (+40% AP) magic damage to enemies and slows them by 99% for ~~1~~**1.2** ~~second~~**seconds**.\nIf the enemy is already slowed, they are rooted instead. If they are rooted, they are stunned."
+        }
+      ],
+      "goldens": [],
+      "id": "seraphine",
+      "kind": "champion",
+      "name": "Seraphine"
+    },
+    {
+      "changes": [
+        {
+          "after": "—",
+          "before": "",
+          "field": "スキル5"
+        }
+      ],
+      "goldens": [],
+      "id": "sylas",
+      "kind": "champion",
+      "name": "Sylas"
+    },
+    {
+      "changes": [
+        {
+          "after": "Lv2 38, Lv3 42, Lv4 46, Lv5 50, Lv6 55, Lv7 60, Lv8 65, Lv9 70, Lv10 75, Lv11 80, Lv12 86, Lv13 92, Lv14 98, Lv15 104",
+          "before": "Lv2 37, Lv3 41, Lv4 44, Lv5 47, Lv6 51, Lv7 55, Lv8 59, Lv9 63, Lv10 67, Lv11 71, Lv12 76, Lv13 81, Lv14 85, Lv15 90",
+          "field": "stats.armor"
+        }
+      ],
+      "goldens": [],
+      "id": "ziggs",
+      "kind": "champion",
+      "name": "Ziggs"
+    }
+  ],
+  "from": "7.3h",
+  "fromUpdated": "2026-12-03 15:40:00",
+  "items": [
+    {
+      "changes": [
+        {
+          "after": "+25 Move Speed",
+          "before": "+25 Move Speed. 400",
+          "field": "description",
+          "numbers": [
+            {
+              "after": "",
+              "before": "400"
+            }
+          ],
+          "wordDiff": "+25 Move Speed~~. 400~~"
+        }
+      ],
+      "goldens": [],
+      "id": "boots-of-speed",
+      "kind": "item",
+      "name": "Boots of Speed"
+    },
+    {
+      "changes": [
+        {
+          "after": "+10% Critical Rate",
+          "before": "+10% Critical Rate 500",
+          "field": "description",
+          "numbers": [
+            {
+              "after": "",
+              "before": "500"
+            }
+          ],
+          "wordDiff": "+10% Critical Rate ~~500~~"
+        }
+      ],
+      "goldens": [],
+      "id": "brawlers-gloves",
+      "kind": "item",
+      "name": "Brawler's Gloves"
+    },
+    {
+      "changes": [
+        {
+          "after": "+20 Armor",
+          "before": "+20 Armor 500",
+          "field": "description",
+          "numbers": [
+            {
+              "after": "",
+              "before": "500"
+            }
+          ],
+          "wordDiff": "+20 Armor ~~500~~"
+        }
+      ],
+      "goldens": [],
+      "id": "cloth-armor",
+      "kind": "item",
+      "name": "Cloth Armor"
+    },
+    {
+      "changes": [
+        {
+          "after": "Sacrifice: When your Worthy ally is nearby, 10% of the damage they take is redirected to you, and you are healed for 10% of the damage they deal to champions.\nPledge: When you buy or rebuy this item, designate an ally champion as Worthy.",
+          "before": "Sacrifice: When your Worthy ally is nearby, 12% of the damage they take is redirected to you, and you are healed for 10% of the damage they deal to champions.\nPledge: When you buy or rebuy this item, designate an ally champion as Worthy.",
+          "field": "description",
+          "numbers": [
+            {
+              "after": "10%",
+              "before": "12%"
+            }
+          ],
+          "wordDiff": "Sacrifice: When your Worthy ally is nearby, ~~12%~~**10%** of the damage they take is redirected to you, and you are healed for 10% of the damage they deal to champions.\nPledge: When you buy or rebuy this item, designate an ally champion as Worthy."
+        }
+      ],
+      "goldens": [],
+      "id": "knights-vow",
+      "kind": "item",
+      "name": "Knight's Vow"
+    },
+    {
+      "changes": [
+        {
+          "after": "+12 Attack Damage",
+          "before": "+12 Attack Damage 500",
+          "field": "description",
+          "numbers": [
+            {
+              "after": "",
+              "before": "500"
+            }
+          ],
+          "wordDiff": "+12 Attack Damage ~~500~~"
+        }
+      ],
+      "goldens": [],
+      "id": "long-sword",
+      "kind": "item",
+      "name": "Long Sword"
+    },
+    {
+      "changes": [
+        {
+          "after": "+20 Magic Resistance",
+          "before": "+20 Magic Resistance 500",
+          "field": "description",
+          "numbers": [
+            {
+              "after": "",
+              "before": "500"
+            }
+          ],
+          "wordDiff": "+20 Magic Resistance ~~500~~"
+        }
+      ],
+      "goldens": [],
+      "id": "null-magic-mantle",
+      "kind": "item",
+      "name": "Null-Magic Mantle"
+    },
+    {
+      "changes": [
+        {
+          "after": "Guiding Light: Upon casting your ultimate ability, you Transcend, increasing your Max Health by 10% for 6 seconds. While Transcended, you and allied champions within 1,200 units heal for 2% of their max Health per second over the duration (60 second Cooldown).\nHeals are reduced by 50% for ranged champions.",
+          "before": "Guiding Light: Upon casting your ultimate ability, you Transcend, increasing your Max Health by 10% for 6 seconds. While Transcended, you and allied champions within 1,200 units heal for 2.5% of their max Health per second over the duration (60 second Cooldown).\nHeals are reduced by 50% for ranged champions.",
+          "field": "description",
+          "numbers": [
+            {
+              "after": "2%",
+              "before": "2.5%"
+            }
+          ],
+          "wordDiff": "Guiding Light: Upon casting your ultimate ability, you Transcend, increasing your Max Health by 10% for 6 seconds. While Transcended, you and allied champions within 1,200 units heal for ~~2.5%~~**2%** of their max Health per second over the duration (60 second Cooldown).\nHeals are reduced by 50% for ranged champions."
+        }
+      ],
+      "goldens": [],
+      "id": "radiant-virtue",
+      "kind": "item",
+      "name": "Radiant Virtue"
+    },
+    {
+      "changes": [
+        {
+          "after": "+150 Max Health",
+          "before": "+150 Max Health 500",
+          "field": "description",
+          "numbers": [
+            {
+              "after": "",
+              "before": "500"
+            }
+          ],
+          "wordDiff": "+150 Max Health ~~500~~"
+        }
+      ],
+      "goldens": [],
+      "id": "ruby-crystal",
+      "kind": "item",
+      "name": "Ruby Crystal"
+    },
+    {
+      "changes": [
+        {
+          "after": "2900",
+          "before": "2800",
+          "field": "price"
+        }
+      ],
+      "goldens": [],
+      "id": "stormsurge",
+      "kind": "item",
+      "name": "Stormsurge"
+    }
+  ],
+  "mapperNotes": {
+    "added": [
+      {
+        "note": "armor: level 3 is 42, 2 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 4 is 46, 3 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 5 is 50, 4 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 6 is 55, 4 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 7 is 60, 4 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 8 is 65, 4 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 9 is 70, 4 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 10 is 75, 4 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 11 is 80, 4 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 12 is 86, 3 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 13 is 92, 2 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      }
+    ],
+    "removed": [
+      {
+        "note": "armor: level 4 is 44, 2 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 5 is 47, 3 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 6 is 51, 3 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 7 is 55, 3 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 8 is 59, 3 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 9 is 63, 3 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 10 is 67, 3 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 11 is 71, 3 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      },
+      {
+        "note": "armor: level 12 is 76, 2 off a straight line from level 1 to 15",
+        "subject": "champion ziggs"
+      }
+    ]
+  },
+  "needsReview": [
+    {
+      "changes": [
+        {
+          "after": "Lv1 345, Lv2 345, Lv3 345, Lv4 345, Lv5 345, Lv6 345, Lv7 345, Lv8 345, Lv9 345, Lv10 345, Lv11 345, Lv12 345, Lv13 345, Lv14 345, Lv15 345",
+          "before": "Lv1 340, Lv2 340, Lv3 340, Lv4 340, Lv5 340, Lv6 340, Lv7 340, Lv8 340, Lv9 340, Lv10 340, Lv11 340, Lv12 340, Lv13 340, Lv14 340, Lv15 340",
+          "field": "stats.moveSpeed"
+        },
+        {
+          "after": "When Alistar takes damage, he heals himself for 30 (based on level) and nearby allied champions for 45 (based on level).\nKnocking up or stunning champions with Alistar's abilities reduces the cooldown by 10 seconds.",
+          "before": "When Alistar takes damage, he heals himself for 27 (based on level) and nearby allied champions for 54 (based on level).\nKnocking up or stunning champions with Alistar's abilities reduces the cooldown by 10 seconds.",
+          "field": "passive.description",
+          "numbers": [
+            {
+              "after": "30",
+              "before": "27"
+            },
+            {
+              "after": "45",
+              "before": "54"
+            }
+          ],
+          "wordDiff": "When Alistar takes damage, he heals himself for ~~27~~**30** (based on level) and nearby allied champions for ~~54~~**45** (based on level).\nKnocking up or stunning champions with Alistar's abilities reduces the cooldown by 10 seconds."
+        }
+      ],
+      "goldens": [],
+      "id": "alistar",
+      "kind": "champion",
+      "name": "Alistar",
+      "severity": "changed"
+    },
+    {
+      "changes": [
+        {
+          "after": "50/80/110/140",
+          "before": "50/70/90/110",
+          "field": "w.scaling.护盾"
+        }
+      ],
+      "goldens": [],
+      "id": "diana",
+      "kind": "champion",
+      "name": "Diana",
+      "severity": "changed"
+    },
+    {
+      "changes": [
+        {
+          "after": "Fires a bolt, dealing 25 (+125% AD +40% AP) physical damage to the first enemy hit.\nHitting a target reduces Ezreal's ability cooldowns by 1.5 seconds.\nApplies on-hit effects.",
+          "before": "Fires a bolt, dealing 25 (+135% AD +30% AP) physical damage to the first enemy hit.\nHitting a target reduces Ezreal's ability cooldowns by 1.5 seconds.\nApplies on-hit effects.",
+          "field": "q.description",
+          "numbers": [
+            {
+              "after": "125%",
+              "before": "135%"
+            },
+            {
+              "after": "40%",
+              "before": "30%"
+            }
+          ],
+          "wordDiff": "Fires a bolt, dealing 25 (+~~135%~~**125%** AD +~~30%~~**40%** AP) physical damage to the first enemy hit.\nHitting a target reduces Ezreal's ability cooldowns by 1.5 seconds.\nApplies on-hit effects."
+        },
+        {
+          "after": "Fires an orb that sticks to a champion, epic monster or structure for 4 seconds.\nHitting the target with an attack or ability detonates the orb, dealing 80 (+85% bonus AD +90% AP) magic damage and refunding 60 Mana.",
+          "before": "Fires an orb that sticks to a champion, epic monster or structure for 4 seconds.\nHitting the target with an attack or ability detonates the orb, dealing 80 (+60% bonus AD +75% AP) magic damage and refunding 60 Mana.",
+          "field": "w.description",
+          "numbers": [
+            {
+              "after": "85%",
+              "before": "60%"
+            },
+            {
+              "after": "90%",
+              "before": "75%"
+            }
+          ],
+          "wordDiff": "Fires an orb that sticks to a champion, epic monster or structure for 4 seconds.\nHitting the target with an attack or ability detonates the orb, dealing 80 (+~~60%~~**85%** bonus AD +~~75%~~**90%** AP) magic damage and refunding 60 Mana."
+        },
+        {
+          "after": "7/7/7/7",
+          "before": "10/10/10/10",
+          "field": "w.scaling.cd"
+        },
+        {
+          "after": "90%/90%/90%/90%",
+          "before": "75%/80%/85%/90%",
+          "field": "w.scaling.额外法强系数"
+        }
+      ],
+      "goldens": [],
+      "id": "ezreal",
+      "kind": "champion",
+      "name": "Ezreal",
+      "severity": "changed"
+    },
+    {
+      "changes": [
+        {
+          "after": "Attacks deal an additional 24 (based on level) (+45% AP) magic damage over 3 seconds.\nDeals 85% damage to monsters.",
+          "before": "Attacks deal an additional 24 (based on level) (+45% AP) magic damage over 3 seconds.\nDeals 100% damage to monsters.",
+          "field": "passive.description",
+          "numbers": [
+            {
+              "after": "85%",
+              "before": "100%"
+            }
+          ],
+          "wordDiff": "Attacks deal an additional 24 (based on level) (+45% AP) magic damage over 3 seconds.\nDeals ~~100%~~**85%** damage to monsters."
+        }
+      ],
+      "goldens": [],
+      "id": "fizz",
+      "kind": "champion",
+      "name": "Fizz",
+      "severity": "changed"
+    },
+    {
+      "changes": [
+        {
+          "after": "Kayle ascends as she gains levels.\nLevel 1: Attacks grant 4% (+1% AP) Attack Speed for 5 seconds, stacking up to 5 times. Gains 8% Movement Speed at max stacks.\nLevel 5: Attack range is increased to 550 units.\nLevel 9: Attacks fire waves of flame at max stacks, dealing the passive damage of Starfire Spellblade.\nLevel 13: Attack range is increased to 600. The bonus from reaching max stacks becomes permanent.",
+          "before": "Kayle ascends as she gains levels.\nLevel 1: Attacks grant 4% (+1% AP) Attack Speed for 5 seconds, stacking up to 5 times. Gains 8% Movement Speed at max stacks.\nLevel 5: Attack range is increased to 525 units.\nLevel 9: Attacks fire waves of flame at max stacks, dealing the passive damage of Starfire Spellblade.\nLevel 13: Attack range is increased to 575. The bonus from reaching max stacks becomes permanent.",
+          "field": "passive.description",
+          "numbers": [
+            {
+              "after": "550",
+              "before": "525"
+            },
+            {
+              "after": "600",
+              "before": "575"
+            }
+          ],
+          "wordDiff": "Kayle ascends as she gains levels.\nLevel 1: Attacks grant 4% (+1% AP) Attack Speed for 5 seconds, stacking up to 5 times. Gains 8% Movement Speed at max stacks.\nLevel 5: Attack range is increased to ~~525~~**550** units.\nLevel 9: Attacks fire waves of flame at max stacks, dealing the passive damage of Starfire Spellblade.\nLevel 13: Attack range is increased to ~~575~~**600**. The bonus from reaching max stacks becomes permanent."
+        }
+      ],
+      "goldens": [],
+      "id": "kayle",
+      "kind": "champion",
+      "name": "Kayle",
+      "severity": "changed"
+    },
+    {
+      "changes": [
+        {
+          "after": "Wraps himself or an allied champion in protective flames, absorbing 60 (+40% AP) damage and granting 10% bonus Movement Speed for 2.5 seconds. The shield and bonus Movement Speed are stackable.\nGains a charge every 16 seconds, storing up to 2 charges.",
+          "before": "Wraps himself or an allied champion in protective flames, absorbing 60 (+30% AP) damage and granting 10% bonus Movement Speed for 2.5 seconds. The shield and bonus Movement Speed are stackable.\nGains a charge every 16 seconds, storing up to 2 charges.",
+          "field": "e.description",
+          "numbers": [
+            {
+              "after": "40%",
+              "before": "30%"
+            }
+          ],
+          "wordDiff": "Wraps himself or an allied champion in protective flames, absorbing 60 (+~~30%~~**40%** AP) damage and granting 10% bonus Movement Speed for 2.5 seconds. The shield and bonus Movement Speed are stackable.\nGains a charge every 16 seconds, storing up to 2 charges."
+        }
+      ],
+      "goldens": [],
+      "id": "milio",
+      "kind": "champion",
+      "name": "Milio",
+      "severity": "changed"
+    },
+    {
+      "changes": [
+        {
+          "after": "9/8/7/6",
+          "before": "11/9/7/5",
+          "field": "q.scaling.cd"
+        },
+        {
+          "after": "60/85/110/135",
+          "before": "60/75/90/105",
+          "field": "q.scaling.基础伤害"
+        },
+        {
+          "after": "Deals 60 (+40% AP) magic damage to enemies and slows them by 99% for 1.2 seconds.\nIf the enemy is already slowed, they are rooted instead. If they are rooted, they are stunned.",
+          "before": "Deals 60 (+40% AP) magic damage to enemies and slows them by 99% for 1 second.\nIf the enemy is already slowed, they are rooted instead. If they are rooted, they are stunned.",
+          "field": "e.description",
+          "numbers": [
+            {
+              "after": "1.2",
+              "before": "1"
+            }
+          ],
+          "wordDiff": "Deals 60 (+40% AP) magic damage to enemies and slows them by 99% for ~~1~~**1.2** ~~second~~**seconds**.\nIf the enemy is already slowed, they are rooted instead. If they are rooted, they are stunned."
+        }
+      ],
+      "goldens": [],
+      "id": "seraphine",
+      "kind": "champion",
+      "name": "Seraphine",
+      "severity": "changed"
+    },
+    {
+      "changes": [
+        {
+          "after": "+12 Attack Damage",
+          "before": "+12 Attack Damage 500",
+          "field": "description",
+          "numbers": [
+            {
+              "after": "",
+              "before": "500"
+            }
+          ],
+          "wordDiff": "+12 Attack Damage ~~500~~"
+        }
+      ],
+      "goldens": [],
+      "id": "long-sword",
+      "kind": "item",
+      "name": "Long Sword",
+      "severity": "changed"
+    }
+  ],
+  "officialNotes": {
+    "autoReviewed": [],
+    "excludedCount": 0,
+    "found": true,
+    "mentioned": [
+      {
+        "heading": "FIZZ",
+        "lines": [
+          {
+            "after": "85%",
+            "before": "100%",
+            "group": "Seastone Trident",
+            "status": "reflected",
+            "text": "Damage to Monsters: 100% → 85%"
+          }
+        ],
+        "ref": {
+          "id": "fizz",
+          "kind": "champion",
+          "name": "Fizz"
+        },
+        "status": "reflected"
+      },
+      {
+        "heading": "EZREAL",
+        "lines": [
+          {
+            "after": "25/55/85/115 + 125% Attack Damage + 40% Ability Power",
+            "before": "25/55/85/115 + 135% Attack Damage + 30% Ability Power",
+            "group": "Mystic Shot",
+            "status": "reflected",
+            "text": "Damage: 25/55/85/115 + 135% Attack Damage + 30% Ability Power → 25/55/85/115 + 125% Attack Damage + 40% Ability Power"
+          },
+          {
+            "after": "7s",
+            "before": "10s",
+            "group": "Essence Flux",
+            "status": "reflected",
+            "text": "Cooldown: 10s → 7s"
+          },
+          {
+            "after": "80/155/230/305 + 85% bonus Attack Damage + 90% Ability Power",
+            "before": "80/155/230/305 + 60% bonus Attack Damage + 75%/80%/85%/90% Ability Power",
+            "group": "Essence Flux",
+            "status": "reflected",
+            "text": "Damage: 80/155/230/305 + 60% bonus Attack Damage + 75%/80%/85%/90% Ability Power → 80/155/230/305 + 85% bonus Attack Damage + 90% Ability Power"
+          }
+        ],
+        "ref": {
+          "id": "ezreal",
+          "kind": "champion",
+          "name": "Ezreal"
+        },
+        "status": "reflected"
+      },
+      {
+        "heading": "KAYLE",
+        "lines": [
+          {
+            "after": "550",
+            "before": "525",
+            "group": "Divine Ascent",
+            "status": "reflected",
+            "text": "Attack Range from level 5 onward: 525 → 550"
+          },
+          {
+            "after": "600",
+            "before": "575",
+            "group": "Divine Ascent",
+            "status": "reflected",
+            "text": "Attack Range from level 13 onward: 575 → 600"
+          }
+        ],
+        "ref": {
+          "id": "kayle",
+          "kind": "champion",
+          "name": "Kayle"
+        },
+        "status": "reflected"
+      },
+      {
+        "heading": "MILIO",
+        "lines": [
+          {
+            "after": "40% Ability Power",
+            "before": "30% Ability Power",
+            "group": "Warm Hugs",
+            "status": "reflected",
+            "text": "Shield Ability Power ratio: 30% Ability Power → 40% Ability Power"
+          }
+        ],
+        "ref": {
+          "id": "milio",
+          "kind": "champion",
+          "name": "Milio"
+        },
+        "status": "reflected"
+      },
+      {
+        "heading": "ZIGGS",
+        "lines": [
+          {
+            "after": "5",
+            "before": "4",
+            "group": "Base Stats",
+            "status": "reflected",
+            "text": "Armor per Level: 4 → 5"
+          }
+        ],
+        "ref": {
+          "id": "ziggs",
+          "kind": "champion",
+          "name": "Ziggs"
+        },
+        "status": "reflected"
+      },
+      {
+        "heading": "SERAPHINE",
+        "lines": [
+          {
+            "after": "9/8/7/6s",
+            "before": "11/9/7/5s",
+            "group": "High Note",
+            "status": "reflected",
+            "text": "Cooldown: 11/9/7/5s → 9/8/7/6s"
+          },
+          {
+            "after": "60/85/110/135 + 45% Ability Power",
+            "before": "60/75/90/105 + 45% Ability Power",
+            "group": "High Note",
+            "status": "reflected",
+            "text": "Damage: 60/75/90/105 + 45% Ability Power → 60/85/110/135 + 45% Ability Power"
+          },
+          {
+            "after": "1.2s",
+            "before": "1s",
+            "group": "Beat Drop",
+            "status": "reflected",
+            "text": "Slow Duration: 1s → 1.2s"
+          }
+        ],
+        "ref": {
+          "id": "seraphine",
+          "kind": "champion",
+          "name": "Seraphine"
+        },
+        "status": "reflected"
+      },
+      {
+        "heading": "ALISTAR",
+        "lines": [
+          {
+            "after": "3.45",
+            "before": "3.4",
+            "group": "Base Stats",
+            "status": "not found",
+            "text": "Movement Speed: 3.4 → 3.45"
+          },
+          {
+            "after": "30–226 (based on level)",
+            "before": "27–160 (based on level)",
+            "group": "Triumphant Roar",
+            "status": "not found",
+            "text": "Self-healing: 27–160 (based on level) → 30–226 (based on level)"
+          },
+          {
+            "after": "45–339 (based on level)",
+            "before": "54–320 (based on level)",
+            "group": "Triumphant Roar",
+            "status": "not found",
+            "text": "Healing for allies: 54–320 (based on level) → 45–339 (based on level)"
+          }
+        ],
+        "ref": {
+          "id": "alistar",
+          "kind": "champion",
+          "name": "Alistar"
+        },
+        "status": "not in wrpocket"
+      },
+      {
+        "heading": "DIANA",
+        "lines": [
+          {
+            "after": "50/80/110/140",
+            "before": "50/70/90/110",
+            "group": "Pale Cascade",
+            "status": "reflected",
+            "text": "Base Shield: 50/70/90/110 → 50/80/110/140"
+          }
+        ],
+        "ref": {
+          "id": "diana",
+          "kind": "champion",
+          "name": "Diana"
+        },
+        "status": "reflected"
+      },
+      {
+        "heading": "Stormsurge",
+        "lines": [
+          {
+            "after": "2900",
+            "before": "2800",
+            "group": null,
+            "status": "reflected",
+            "text": "Price: 2800 → 2900"
+          }
+        ],
+        "ref": {
+          "id": "stormsurge",
+          "kind": "item",
+          "name": "Stormsurge"
+        },
+        "status": "reflected"
+      },
+      {
+        "heading": "Radiant Virtue",
+        "lines": [
+          {
+            "after": "2% Max Health",
+            "before": "2.5% Max Health",
+            "group": null,
+            "status": "reflected",
+            "text": "Healing per Second: 2.5% Max Health → 2% Max Health"
+          }
+        ],
+        "ref": {
+          "id": "radiant-virtue",
+          "kind": "item",
+          "name": "Radiant Virtue"
+        },
+        "status": "reflected"
+      },
+      {
+        "heading": "Knight's Vow",
+        "lines": [
+          {
+            "after": "10%",
+            "before": "12%",
+            "group": null,
+            "status": "reflected",
+            "text": "Damage Redirected: 12% → 10%"
+          }
+        ],
+        "ref": {
+          "id": "knights-vow",
+          "kind": "item",
+          "name": "Knight's Vow"
+        },
+        "status": "reflected"
+      }
+    ],
+    "notesFlags": [],
+    "published": "2026-12-23T10:00:00.000Z",
+    "unmatched": [],
+    "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3i/"
+  },
+  "removed": [],
+  "textSync": [],
+  "to": "7.3i",
+  "toUpdated": "2026-12-24 19:18:48"
+}
