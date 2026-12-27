@@ -160,7 +160,7 @@
       "base.hpregen": "9",
       "base.hpregenperlevel": "0.81",
       "base.magic": "0",
-      "base.movespeed": "340",
+      "base.movespeed": "345",
       "base.mp": "345",
       "base.mpperlevel": "41",
       "base.mpregen": "12",
@@ -819,7 +819,7 @@
       "w.cd": "13/11/10/8",
       "w.cost": "70",
       "w.基础伤害": "25/40/55/70",
-      "w.护盾": "50/70/90/110"
+      "w.护盾": "50/80/110/140"
     },
     "champion:dr-mundo": {
       "base.armor": "40",
@@ -1019,11 +1019,11 @@
       "r.cost": "100",
       "r.基础伤害": "350/500/650",
       "w.MP": "50/50/50/50",
-      "w.cd": "10/10/10/10",
+      "w.cd": "7/7/7/7",
       "w.cost": "50",
       "w.基础伤害": "80/155/230/305",
       "w.法力恢复": "60/70/80/90",
-      "w.额外法强系数": "75%/80%/85%/90%"
+      "w.额外法强系数": "90%/90%/90%/90%"
     },
     "champion:fiddlesticks": {
       "base.armor": "34",
@@ -1107,7 +1107,7 @@
       "w.基础伤害": "120/170/220/270"
     },
     "champion:fizz": {
-      "base.armor": "30",
+      "base.armor": "34",
       "base.armorperlevel": "5",
       "base.attack": "58",
       "base.attackspeed": "0.22",
@@ -1141,7 +1141,7 @@
       "r.最低伤害": "150/250/350",
       "r.最大基础伤害": "300/400/500",
       "w.MP": "30/40/50/60",
-      "w.cd": "10/9/9/8",
+      "w.cd": "8/7/6/5",
       "w.cost": "30",
       "w.后续额外伤害": "10/15/20/25",
       "w.首次额外伤害": "50/75/100/125"
@@ -1459,7 +1459,7 @@
       "base.attackspeed": "0.14",
       "base.attackspeedperlevel": "0.025",
       "base.crit": "2",
-      "base.hp": "630",
+      "base.hp": "600",
       "base.hpperlevel": "120",
       "base.hpregen": "8",
       "base.hpregenperlevel": "0.6",
@@ -1467,7 +1467,7 @@
       "base.movespeed": "355",
       "base.mp": "480",
       "base.mpperlevel": "50",
-      "base.mpregen": "12",
+      "base.mpregen": "10",
       "base.mpregenperlevel": "1",
       "base.spellblock": "36",
       "base.spellblockperlevel": "1.2",
@@ -1507,7 +1507,7 @@
     "champion:irelia": {
       "base.armor": "46",
       "base.armorperlevel": "5",
-      "base.attack": "58",
+      "base.attack": "62",
       "base.attackspeed": "0.22",
       "base.attackspeedperlevel": "0.016",
       "base.crit": "2",
@@ -1529,7 +1529,7 @@
       "e.基础伤害": "80/130/180/230",
       "name": "艾瑞莉娅",
       "q.MP": "20/20/20/20",
-      "q.cd": "9/8/7/6",
+      "q.cd": "8/7/6/5",
       "q.cost": "20",
       "q.回复": "19%/21%/23%/25%",
       "q.基础伤害": "15/45/75/105",
@@ -2473,7 +2473,7 @@
       "base.spellblock": "30",
       "base.spellblockperlevel": "1.2",
       "e.MP": "60/70/80/90",
-      "e.cd": "10/10/10/10",
+      "e.cd": "10/9/9/8",
       "e.cost": "60",
       "e.基础伤害": "80/120/160/200",
       "e.护盾": "60/100/140/180",
@@ -3052,7 +3052,7 @@
     "champion:nocturne": {
       "base.armor": "43",
       "base.armorperlevel": "4.5",
-      "base.attack": "54",
+      "base.attack": "56",
       "base.attackspeed": "0.11",
       "base.attackspeedperlevel": "0.024",
       "base.crit": "2",
@@ -3494,14 +3494,14 @@
       "base.armorperlevel": "4.5",
       "base.attack": "62",
       "base.attackspeed": "0.2",
-      "base.attackspeedperlevel": "0.01",
+      "base.attackspeedperlevel": "0.02",
       "base.crit": "2",
       "base.hp": "630",
-      "base.hpperlevel": "128",
+      "base.hpperlevel": "134",
       "base.hpregen": "7",
       "base.hpregenperlevel": "0.6",
       "base.magic": "0",
-      "base.movespeed": "345",
+      "base.movespeed": "350",
       "base.mp": "0",
       "base.mpperlevel": "0",
       "base.mpregen": "0",
@@ -3511,11 +3511,11 @@
       "e.cd": "6/6/6/6",
       "e.基础伤害": "80/110/140/170",
       "name": "雷克塞",
-      "q.cd": "4/3/3/2",
+      "q.cd": "3/3/2/2",
       "q.女王之怒丨冷却时间": "3/3/3/3",
       "q.攻击系数": "40%/45%/50%/55%",
       "r.cd": "70/60/50",
-      "r.基础伤害": "150/250/350",
+      "r.基础伤害": "175/275/375",
       "r.百分比生命值伤害": "15%/17.5%/20%",
       "w.cd": "4/4/4/4",
       "w.遁地丨移速": "25/30/35/40"
@@ -3838,9 +3838,9 @@
       "e.基础伤害": "60/95/130/165",
       "name": "萨勒芬妮",
       "q.MP": "60/60/60/60",
-      "q.cd": "11/9/7/5",
+      "q.cd": "9/8/7/6",
       "q.cost": "60",
-      "q.基础伤害": "60/75/90/105",
+      "q.基础伤害": "60/85/110/135",
       "r.MP": "100/100/100",
       "r.cd": "105/90/75",
       "r.cost": "100",
@@ -4143,7 +4143,7 @@
       "base.spellblock": "30",
       "base.spellblockperlevel": "1.4",
       "e.MP": "65/65/65/65",
-      "e.cd": "18/16/14/12",
+      "e.cd": "22/19/16/13",
       "e.cost": "65",
       "e.基础伤害": "15/20/25/30",
       "name": "斯莫德",
@@ -4157,7 +4157,7 @@
       "r.回复": "100/135/170",
       "r.基础伤害": "300/450/600",
       "w.MP": "50/55/60/65",
-      "w.cd": "12/11/10/9",
+      "w.cd": "13/12/11/10",
       "w.cost": "50",
       "w.基础伤害": "65/85/105/125",
       "w.引爆伤害": "10/35/60/85"
@@ -4582,7 +4582,7 @@
       "e.cd": "11/10/9/8",
       "e.基础伤害": "80/120/160/200",
       "name": "泰达米尔",
-      "q.cd": "12",
+      "q.cd": "10",
       "q.回复": "55",
       "q.掉生命转攻击": "0.25",
       "q.攻击提升": "7",
@@ -4791,7 +4791,7 @@
       "w.MP": "45/45/45/45",
       "w.cd": "18/17/16/15",
       "w.cost": "45",
-      "w.伤害比例": "3%/6%/9%/12%",
+      "w.伤害比例": "5.5%/7%/8.5%/10%",
       "w.攻速加成": "40%/45%/50%/55%",
       "w.最低真实伤害": "50/65/80/95"
     },
@@ -4959,7 +4959,7 @@
     "champion:viego": {
       "base.armor": "46",
       "base.armorperlevel": "5",
-      "base.attack": "60",
+      "base.attack": "64",
       "base.attackspeed": "0.22",
       "base.attackspeedperlevel": "0.025",
       "base.crit": "2",
@@ -5031,7 +5031,7 @@
       "w.移速降低": "30%/35%/40%/45%"
     },
     "champion:vladimir": {
-      "base.armor": "37",
+      "base.armor": "32",
       "base.armorperlevel": "5",
       "base.attack": "52",
       "base.attackspeed": "0.14",
@@ -5491,7 +5491,7 @@
     },
     "champion:ziggs": {
       "base.armor": "34",
-      "base.armorperlevel": "4",
+      "base.armorperlevel": "5",
       "base.attack": "52",
       "base.attackspeed": "0.14",
       "base.attackspeedperlevel": "0.014",
@@ -5729,7 +5729,7 @@
       "from": "boots-of-speed,dagger",
       "name": "狂战士胫甲",
       "price": "1200",
-      "stat.attackSpeed": "35",
+      "stat.attackSpeed": "30",
       "stat.moveSpeed": "45"
     },
     "item:bf-sword": {
@@ -5901,6 +5901,200 @@
       "stat.hp": "500",
       "stat.mp": "1200"
     },
+    "item:cn-2702": {
+      "from": "fiendish-codex,lost-chapter,lost-chapter",
+      "name": "残疫",
+      "price": "3688",
+      "stat.magicAttack": "95",
+      "stat.magicPeneRate": "7",
+      "stat.mp": "600"
+    },
+    "item:cn-2703": {
+      "from": "caulfields-warhammer,serrated-dirk,serrated-dirk",
+      "name": "狂妄",
+      "price": "3888",
+      "stat.ad": "65",
+      "stat.armorPene": "18"
+    },
+    "item:cn-2705": {
+      "from": "long-sword,long-sword,serrated-dirk",
+      "name": "幽魂弯刀",
+      "price": "3000",
+      "stat.ad": "55",
+      "stat.armorPene": "20"
+    },
+    "item:cn-2706": {
+      "from": "blasting-wand,lost-chapter",
+      "name": "实现器",
+      "price": "3000",
+      "stat.magicAttack": "80",
+      "stat.mp": "400"
+    },
+    "item:cn-2707": {
+      "from": "cn-2208,noonquiver",
+      "name": "杜朗之锐",
+      "price": "3000",
+      "stat.ad": "40",
+      "stat.attackSpeed": "25",
+      "stat.critRate": "25"
+    },
+    "item:cn-2708": {
+      "from": "bf-sword,vampiric-scepter",
+      "name": "无穷饥渴",
+      "price": "3200",
+      "stat.ad": "65",
+      "stat.ductRate": "20"
+    },
+    "item:cn-2709": {
+      "from": "caulfields-warhammer,serrated-dirk",
+      "name": "亵渎九头蛇",
+      "price": "3000",
+      "stat.ad": "55",
+      "stat.armorPene": "18"
+    },
+    "item:cn-2711": {
+      "from": "",
+      "name": "钢铁合剂",
+      "price": "500"
+    },
+    "item:cn-2712": {
+      "from": "",
+      "name": "巫术合剂",
+      "price": "500"
+    },
+    "item:cn-2713": {
+      "from": "",
+      "name": "愤怒合剂",
+      "price": "500"
+    },
+    "item:cn-2751": {
+      "from": "",
+      "name": "来一张",
+      "price": "3000"
+    },
+    "item:cn-2752": {
+      "from": "",
+      "name": "再来一张",
+      "price": "6000"
+    },
+    "item:cn-2753": {
+      "from": "",
+      "name": "再来亿张",
+      "price": "9000"
+    },
+    "item:cn-2771": {
+      "from": "",
+      "name": "金币饮品",
+      "price": "0"
+    },
+    "item:cn-2772": {
+      "from": "",
+      "name": "帽子饮品",
+      "price": "0"
+    },
+    "item:cn-2773": {
+      "from": "",
+      "name": "击倒饮品",
+      "price": "0"
+    },
+    "item:cn-2774": {
+      "from": "",
+      "name": "护盾饮品",
+      "price": "0"
+    },
+    "item:cn-2775": {
+      "from": "",
+      "name": "生命饮品",
+      "price": "0"
+    },
+    "item:cn-2776": {
+      "from": "",
+      "name": "贪吃魄罗",
+      "price": "0"
+    },
+    "item:cn-2778": {
+      "from": "",
+      "name": "变大变小",
+      "price": "0"
+    },
+    "item:cn-2779": {
+      "from": "",
+      "name": "超级数值",
+      "price": "0"
+    },
+    "item:cn-2783": {
+      "from": "",
+      "name": "应援棒",
+      "price": "6"
+    },
+    "item:cn-2801": {
+      "from": "lost-chapter,lost-chapter",
+      "name": "黎明核心",
+      "price": "2700",
+      "stat.magicAttack": "70",
+      "stat.mp": "400"
+    },
+    "item:cn-2802": {
+      "from": "",
+      "name": "钻头长矛",
+      "price": "4000",
+      "stat.attackSpeed": "30"
+    },
+    "item:cn-2805": {
+      "from": "caulfields-warhammer,serrated-dirk",
+      "name": "公理圆弧",
+      "price": "3200",
+      "stat.ad": "55",
+      "stat.armorPene": "18"
+    },
+    "item:cn-2807": {
+      "from": "chain-vest,giants-belt",
+      "name": "大亨之铠",
+      "price": "2500",
+      "stat.armor": "40",
+      "stat.hp": "400",
+      "stat.hpRegen": "100"
+    },
+    "item:cn-2902": {
+      "from": "",
+      "name": "金铲铲",
+      "price": "2000",
+      "stat.ad": "20",
+      "stat.armor": "20",
+      "stat.armorPeneRate": "7",
+      "stat.attackSpeed": "20",
+      "stat.critRate": "20",
+      "stat.healthPerAttack": "0.1",
+      "stat.hp": "100",
+      "stat.hpRegen": "100",
+      "stat.magicAttack": "40",
+      "stat.magicBlock": "20",
+      "stat.magicPeneRate": "7",
+      "stat.moveSpeed": "10",
+      "stat.mp": "100",
+      "stat.mpRegen": "100"
+    },
+    "item:cn-2903": {
+      "from": "aether-wisp,blasting-wand",
+      "name": "困惑",
+      "price": "3000",
+      "stat.critRate": "7",
+      "stat.magicAttack": "85"
+    },
+    "item:cn-2904": {
+      "from": "hearthbound-axe,noonquiver",
+      "name": "灵恸",
+      "price": "3000",
+      "stat.ad": "40",
+      "stat.attackSpeed": "25",
+      "stat.critRate": "25"
+    },
+    "item:cn-2905": {
+      "from": "caulfields-warhammer,serrated-dirk",
+      "name": "恶火小斧",
+      "price": "3000",
+      "stat.ad": "55"
+    },
     "item:cn-2906": {
       "from": "",
       "name": "潜行药剂",
@@ -5940,6 +6134,348 @@
       "from": "",
       "name": "祖安药剂",
       "price": "100"
+    },
+    "item:cn-2914": {
+      "from": "",
+      "name": "金锅锅",
+      "price": "2000"
+    },
+    "item:cn-2952": {
+      "from": "giants-belt,kindlegem,ruby-crystal",
+      "name": "心之钢",
+      "price": "2800",
+      "stat.hp": "700",
+      "stat.hpRegen": "150"
+    },
+    "item:cn-3421": {
+      "from": "brawlers-gloves,fiendish-codex,fiendish-codex",
+      "name": "毁坏仪式",
+      "price": "3000",
+      "stat.critRate": "25",
+      "stat.magicAttack": "60"
+    },
+    "item:cn-3422": {
+      "from": "",
+      "name": "暗钢利爪",
+      "price": "2000",
+      "stat.armor": "40",
+      "stat.attackSpeed": "40",
+      "stat.moveRate": "8"
+    },
+    "item:cn-3423": {
+      "from": "",
+      "name": "爆鸣",
+      "price": "2000",
+      "stat.ad": "30",
+      "stat.attackSpeed": "35",
+      "stat.moveRate": "5"
+    },
+    "item:cn-3424": {
+      "from": "",
+      "name": "魔王之冕",
+      "price": "2000"
+    },
+    "item:cn-3425": {
+      "from": "",
+      "name": "熔石之盾",
+      "price": "2000",
+      "stat.armor": "75",
+      "stat.hp": "200"
+    },
+    "item:cn-3426": {
+      "from": "",
+      "name": "星夜斗篷",
+      "price": "2000",
+      "stat.hp": "200",
+      "stat.magicBlock": "75"
+    },
+    "item:cn-3427": {
+      "from": "",
+      "name": "神圣之剑",
+      "price": "2000",
+      "stat.critRate": "25"
+    },
+    "item:cn-3428": {
+      "from": "",
+      "name": "熵之力",
+      "price": "2000",
+      "stat.critRate": "25",
+      "stat.hp": "300"
+    },
+    "item:cn-3429": {
+      "from": "",
+      "name": "血色赠礼",
+      "price": "2000",
+      "stat.magicAttack": "60"
+    },
+    "item:cn-3430": {
+      "from": "",
+      "name": "艾莉莎的奇迹",
+      "price": "2000",
+      "stat.attackSpeed": "40",
+      "stat.hp": "200"
+    },
+    "item:cn-3431": {
+      "from": "",
+      "name": "断筋者",
+      "price": "2000",
+      "stat.ad": "20",
+      "stat.attackSpeed": "20",
+      "stat.critRate": "25"
+    },
+    "item:cn-3432": {
+      "from": "",
+      "name": "涡轮炼金罐",
+      "price": "2000",
+      "stat.hp": "400"
+    },
+    "item:cn-3433": {
+      "from": "",
+      "name": "双生面具",
+      "price": "2000"
+    },
+    "item:cn-3434": {
+      "from": "",
+      "name": "海克斯弹丸配枪",
+      "price": "2000",
+      "stat.attackSpeed": "40",
+      "stat.hp": "400"
+    },
+    "item:cn-3435": {
+      "from": "",
+      "name": "收割者的过路费",
+      "price": "2000",
+      "stat.attackSpeed": "40",
+      "stat.moveRate": "8"
+    },
+    "item:cn-3436": {
+      "from": "",
+      "name": "天神石板甲",
+      "price": "2000",
+      "stat.armor": "55",
+      "stat.magicBlock": "55"
+    },
+    "item:cn-3437": {
+      "from": "",
+      "name": "暗夜收割者",
+      "price": "2000",
+      "stat.hp": "200",
+      "stat.magicAttack": "40",
+      "stat.moveSpeed": "20"
+    },
+    "item:cn-3438": {
+      "from": "",
+      "name": "恶魔之拥",
+      "price": "2000",
+      "stat.hp": "500"
+    },
+    "item:cn-3440": {
+      "from": "",
+      "name": "台风之力",
+      "price": "2000",
+      "stat.ad": "30",
+      "stat.attackSpeed": "30",
+      "stat.moveRate": "5"
+    },
+    "item:cn-3442": {
+      "from": "",
+      "name": "幻境之刃",
+      "price": "2000",
+      "stat.attackSpeed": "40",
+      "stat.moveRate": "8"
+    },
+    "item:cn-3444": {
+      "from": "",
+      "name": "海克斯召唤装置",
+      "price": "2000",
+      "stat.attackSpeed": "30",
+      "stat.hp": "300",
+      "stat.magicAttack": "60"
+    },
+    "item:cn-3445": {
+      "from": "",
+      "name": "血术师之盔",
+      "price": "2000",
+      "stat.ad": "40"
+    },
+    "item:cn-3446": {
+      "from": "",
+      "name": "激发之匣",
+      "price": "2000",
+      "stat.hp": "250",
+      "stat.magicAttack": "60"
+    },
+    "item:cn-3447": {
+      "from": "",
+      "name": "龙心",
+      "price": "2000"
+    },
+    "item:cn-3448": {
+      "from": "",
+      "name": "斩首者",
+      "price": "2000",
+      "stat.attackSpeed": "35",
+      "stat.moveRate": "5"
+    },
+    "item:cn-3449": {
+      "from": "",
+      "name": "符文雕刻者",
+      "price": "2000",
+      "stat.moveRate": "8"
+    },
+    "item:cn-3450": {
+      "from": "",
+      "name": "残忍",
+      "price": "2000",
+      "stat.armor": "30",
+      "stat.magicAttack": "60",
+      "stat.magicBlock": "30"
+    },
+    "item:cn-3451": {
+      "from": "",
+      "name": "月华咒刃",
+      "price": "2000",
+      "stat.ductRate": "20",
+      "stat.hp": "300",
+      "stat.magicAttack": "60"
+    },
+    "item:cn-3452": {
+      "from": "",
+      "name": "食肉斧剑",
+      "price": "2000",
+      "stat.hp": "400"
+    },
+    "item:cn-3453": {
+      "from": "",
+      "name": "爆炸之球",
+      "price": "2000",
+      "stat.magicAttack": "60",
+      "stat.magicPene": "12",
+      "stat.mp": "400"
+    },
+    "item:cn-3454": {
+      "from": "",
+      "name": "混响之刃",
+      "price": "2000",
+      "stat.armor": "35",
+      "stat.attackSpeed": "30",
+      "stat.magicBlock": "35"
+    },
+    "item:cn-3455": {
+      "from": "",
+      "name": "弑王",
+      "price": "2000",
+      "stat.ad": "45",
+      "stat.armorPene": "18",
+      "stat.moveRate": "8"
+    },
+    "item:cn-3456": {
+      "from": "",
+      "name": "均衡十手",
+      "price": "2000",
+      "stat.hp": "300"
+    },
+    "item:cn-3457": {
+      "from": "",
+      "name": "炎术师的披风",
+      "price": "2000",
+      "stat.hp": "300"
+    },
+    "item:cn-3458": {
+      "from": "",
+      "name": "闪电杖",
+      "price": "2000",
+      "stat.armor": "30",
+      "stat.hp": "300",
+      "stat.magicBlock": "30",
+      "stat.moveRate": "5"
+    },
+    "item:cn-3460": {
+      "from": "",
+      "name": "暮色之锋",
+      "price": "2000",
+      "stat.ad": "40",
+      "stat.magicAttack": "70"
+    },
+    "item:cn-3461": {
+      "from": "",
+      "name": "黑洞护手",
+      "price": "2000",
+      "stat.hp": "600"
+    },
+    "item:cn-3462": {
+      "from": "",
+      "name": "傀儡操纵器",
+      "price": "2000",
+      "stat.attackSpeed": "25",
+      "stat.mpRegen": "150"
+    },
+    "item:cn-3463": {
+      "from": "",
+      "name": "花晓之剑",
+      "price": "2000",
+      "stat.hp": "200",
+      "stat.magicAttack": "30"
+    },
+    "item:cn-3465": {
+      "from": "brawlers-gloves,brawlers-gloves,giants-belt",
+      "name": "阿塔玛的清算",
+      "price": "2000",
+      "stat.critRate": "25",
+      "stat.hp": "500"
+    },
+    "item:cn-3472": {
+      "from": "",
+      "name": "棱彩球",
+      "price": "4000"
+    },
+    "item:cn-3473": {
+      "from": "",
+      "name": "冥火之拥",
+      "price": "2000",
+      "stat.hp": "300"
+    },
+    "item:cn-3477": {
+      "from": "",
+      "name": "竞技场之靴",
+      "price": "250",
+      "stat.armor": "10",
+      "stat.attackSpeed": "10",
+      "stat.hp": "50",
+      "stat.magicBlock": "10",
+      "stat.moveSpeed": "45"
+    },
+    "item:cn-3478": {
+      "from": "",
+      "name": "永霜",
+      "price": "2000",
+      "stat.hp": "250",
+      "stat.magicAttack": "70",
+      "stat.mp": "600"
+    },
+    "item:cn-3479": {
+      "from": "",
+      "name": "至高天诺言",
+      "price": "2000",
+      "stat.magicAttack": "60"
+    },
+    "item:cn-3480": {
+      "from": "",
+      "name": "暗行者之爪",
+      "price": "2000",
+      "stat.ad": "45",
+      "stat.armorPene": "15"
+    },
+    "item:cn-3482": {
+      "from": "caulfields-warhammer,serrated-dirk",
+      "name": "德拉克萨的暮刃",
+      "price": "3000",
+      "stat.ad": "55"
+    },
+    "item:cn-3483": {
+      "from": "",
+      "name": "潘多拉的装备",
+      "price": "0"
     },
     "item:cosmic-drive": {
       "from": "aether-wisp,fiendish-codex,kindlegem",
@@ -6068,8 +6604,8 @@
     "item:fated-ashes": {
       "from": "amplifying-tome",
       "name": "命定灰烬",
-      "price": "900",
-      "stat.magicAttack": "40"
+      "price": "800",
+      "stat.magicAttack": "30"
     },
     "item:fiendhunter-bolts": {
       "from": "kircheis-shard,zeal",
@@ -6160,14 +6696,14 @@
       "name": "鬼索的狂暴之刃",
       "price": "3000",
       "stat.ad": "35",
-      "stat.attackSpeed": "30",
+      "stat.attackSpeed": "25",
       "stat.magicAttack": "30"
     },
     "item:gunmetal-greaves": {
       "from": "berserkers-greaves",
       "name": "炮铜胫甲",
       "price": "2200",
-      "stat.attackSpeed": "50",
+      "stat.attackSpeed": "45",
       "stat.moveSpeed": "45"
     },
     "item:harmonic-echo": {
@@ -6175,7 +6711,7 @@
       "name": "和音之律",
       "price": "2500",
       "stat.hp": "200",
-      "stat.magicAttack": "40",
+      "stat.magicAttack": "25",
       "stat.mpRegen": "50"
     },
     "item:haunting-guise": {
@@ -6748,7 +7284,7 @@
     "item:stormsurge": {
       "from": "aether-wisp,hextech-alternator",
       "name": "风暴狂涌",
-      "price": "2800",
+      "price": "2900",
       "stat.magicAttack": "90",
       "stat.magicPene": "15",
       "stat.moveRate": "6"
@@ -6943,6 +7479,6 @@
       "stat.magicAttack": "110"
     }
   },
-  "fileTime": "2026-12-03 15:39:59",
+  "fileTime": "2026-12-24 19:18:48",
   "version": "7.3"
 }
