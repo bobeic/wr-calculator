@@ -3,7 +3,7 @@
 import type { CnPreview } from '../types'
 
 export const CN_PREVIEW: CnPreview = {
- "checkedAt": "2026-12-31T12:31:57.435Z",
+ "checkedAt": "2027-01-02T11:43:08.374Z",
  "version": "7.3",
  "fileTime": "2026-12-24 19:18:48",
  "log": [
