@@ -4,5 +4,6 @@ import type { PatchLayer } from './overlay'
 import { PATCH_LAYER as PATCH_7_3 } from './7.3/layer'
 import { PATCH_LAYER as PATCH_7_3A } from './7.3a/layer'
 import { PATCH_LAYER as PATCH_7_3H } from './7.3h/layer'
+import { PATCH_LAYER as PATCH_7_3I } from './7.3i/layer'
 
-export const PATCH_LAYERS: PatchLayer[] = [PATCH_7_3, PATCH_7_3A, PATCH_7_3H]
+export const PATCH_LAYERS: PatchLayer[] = [PATCH_7_3, PATCH_7_3A, PATCH_7_3H, PATCH_7_3I]
